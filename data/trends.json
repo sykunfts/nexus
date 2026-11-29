@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-28T02:32:37.157Z",
+  "generatedAt": "2026-11-29T01:05:24.366Z",
   "window": {
-    "from": "2026-11-14",
-    "to": "2026-11-27",
+    "from": "2026-11-15",
+    "to": "2026-11-28",
     "days": 14
   },
   "sources": {
@@ -13,442 +13,442 @@
   },
   "products": {
     "oura-ring-5": {
-      "delta": 274,
+      "delta": 240,
       "label": "Viral",
-      "score": 0.018402783160787584,
+      "score": -0.6185076183622884,
       "confidence": "medium",
       "series": [
+        14,
         17,
         15,
-        18,
-        16,
         100,
-        12,
-        24,
-        24
+        11,
+        13,
+        35,
+        0
       ]
     },
     "ringconn-gen-3": {
-      "delta": 274,
+      "delta": 240,
       "label": "Viral",
-      "score": 0.018402783160787584,
+      "score": -0.6185076183622884,
       "confidence": "medium",
       "series": [
+        14,
         17,
         15,
-        18,
-        16,
         100,
-        12,
-        24,
-        24
+        11,
+        13,
+        35,
+        0
       ]
     },
     "ultrahuman-ring-air": {
-      "delta": 274,
+      "delta": 240,
       "label": "Viral",
-      "score": 0.018402783160787584,
+      "score": -0.6185076183622884,
       "confidence": "medium",
       "series": [
+        14,
         17,
         15,
-        18,
-        16,
         100,
-        12,
-        24,
-        24
+        11,
+        13,
+        35,
+        0
       ]
     },
     "samsung-galaxy-ring": {
-      "delta": 274,
+      "delta": 240,
       "label": "Viral",
-      "score": 0.018402783160787584,
+      "score": -0.6185076183622884,
       "confidence": "medium",
       "series": [
+        14,
         17,
         15,
-        18,
-        16,
         100,
-        12,
-        24,
-        24
+        11,
+        13,
+        35,
+        0
       ]
     },
     "rayban-meta-gen-3": {
-      "delta": 27,
+      "delta": 38,
       "label": "Steady",
-      "score": -0.7424429110634281,
+      "score": -0.726983907764468,
       "confidence": "medium",
       "series": [
-        42,
-        22,
-        28,
-        84,
-        34,
+        21,
+        27,
+        78,
+        33,
         100,
-        24,
-        3
+        23,
+        30,
+        0
       ]
     },
     "even-realities-g2": {
-      "delta": 27,
+      "delta": 38,
       "label": "Steady",
-      "score": -0.7424429110634281,
+      "score": -0.726983907764468,
       "confidence": "medium",
       "series": [
-        42,
-        22,
-        28,
-        84,
-        34,
+        21,
+        27,
+        78,
+        33,
         100,
-        24,
-        3
+        23,
+        30,
+        0
       ]
     },
     "xreal-one": {
-      "delta": 27,
+      "delta": 38,
       "label": "Steady",
-      "score": -0.7424429110634281,
+      "score": -0.726983907764468,
       "confidence": "medium",
       "series": [
-        42,
-        22,
-        28,
-        84,
-        34,
+        21,
+        27,
+        78,
+        33,
         100,
-        24,
-        3
+        23,
+        30,
+        0
       ]
     },
     "meta-ray-ban-display": {
-      "delta": 27,
+      "delta": 38,
       "label": "Steady",
-      "score": -0.7424429110634281,
+      "score": -0.726983907764468,
       "confidence": "medium",
       "series": [
-        42,
-        22,
-        28,
-        84,
-        34,
+        21,
+        27,
+        78,
+        33,
         100,
-        24,
-        3
+        23,
+        30,
+        0
       ]
     },
     "whoop-5-0": {
-      "delta": -30,
+      "delta": 0,
       "label": "Steady",
-      "score": -0.6950645093344416,
+      "score": 0.8683307086965801,
       "confidence": "low",
       "series": [
-        69,
         19,
         100,
         38,
         63,
         63,
         56,
+        94,
         0
       ]
     },
     "garmin-index-sleep-monitor": {
-      "delta": -30,
+      "delta": 0,
       "label": "Steady",
-      "score": -0.6950645093344416,
+      "score": 0.8683307086965801,
       "confidence": "low",
       "series": [
-        69,
         19,
         100,
         38,
         63,
         63,
         56,
+        94,
         0
       ]
     },
     "withings-scanwatch-2": {
-      "delta": -30,
+      "delta": -25,
       "label": "Steady",
-      "score": -0.6855868709191698,
+      "score": -0.4861143579162113,
       "confidence": "low",
       "series": [
-        68,
         57,
         99,
         100,
         65,
         74,
         71,
+        75,
         0
       ]
     },
     "bee-pioneer": {
-      "delta": 84,
+      "delta": 86,
       "label": "Rising",
-      "score": -0.23902629483950094,
+      "score": -0.3644445043635945,
       "confidence": "medium",
       "series": [
-        21,
         13,
-        13,
-        19,
+        14,
+        20,
         26,
         100,
         15,
-        30
+        45,
+        0
       ]
     },
     "bose-ultra-open-2": {
       "delta": -16,
       "label": "Steady",
-      "score": 0.10533863219425339,
+      "score": 0.010900993611299346,
       "confidence": "low",
       "series": [
-        95,
         79,
         77,
         87,
         100,
         92,
         80,
+        97,
         0
       ]
     },
     "sony-linkbuds-open": {
       "delta": -16,
       "label": "Steady",
-      "score": 0.10533863219425339,
+      "score": 0.010900993611299346,
       "confidence": "low",
       "series": [
-        95,
         79,
         77,
         87,
         100,
         92,
         80,
+        97,
         0
       ]
     },
     "shokz-openfit-2-plus": {
       "delta": -16,
       "label": "Steady",
-      "score": 0.10533863219425339,
+      "score": 0.010900993611299346,
       "confidence": "low",
       "series": [
-        95,
         79,
         77,
         87,
         100,
         92,
         80,
+        97,
         0
       ]
     },
     "nothing-ear-open": {
       "delta": -16,
       "label": "Steady",
-      "score": 0.10533863219425339,
+      "score": 0.010900993611299346,
       "confidence": "low",
       "series": [
-        95,
         79,
         77,
         87,
         100,
         92,
         80,
+        97,
         0
       ]
     },
     "marshall-emberton-iii": {
-      "delta": -39,
+      "delta": -43,
       "label": "Steady",
-      "score": -1.2194455593680855,
+      "score": -1.461909888982894,
       "confidence": "low",
       "series": [
-        76,
         100,
         48,
         71,
         81,
         71,
         67,
+        95,
         0
       ]
     },
     "jbl-flip-7": {
-      "delta": -39,
+      "delta": -43,
       "label": "Steady",
-      "score": -1.2194455593680855,
+      "score": -1.461909888982894,
       "confidence": "low",
       "series": [
-        76,
         100,
         48,
         71,
         81,
         71,
         67,
+        95,
         0
       ]
     },
     "aqara-camera-e1": {
-      "delta": -26,
+      "delta": -24,
       "label": "Steady",
-      "score": -0.4831824025036075,
+      "score": -0.41650397995458643,
       "confidence": "low",
       "series": [
-        76,
         58,
         51,
         59,
         73,
         65,
         100,
+        58,
         0
       ]
     },
     "tp-link-tapo-c120": {
-      "delta": -26,
+      "delta": -24,
       "label": "Steady",
-      "score": -0.4831824025036075,
+      "score": -0.41650397995458643,
       "confidence": "low",
       "series": [
-        76,
         58,
         51,
         59,
         73,
         65,
         100,
+        58,
         0
       ]
     },
     "nanoleaf-matter-strip-5m": {
-      "delta": -8,
+      "delta": -26,
       "label": "Steady",
-      "score": -0.18031691399158684,
-      "confidence": "medium",
+      "score": -0.5608236019342258,
+      "confidence": "low",
       "series": [
-        17,
-        16,
-        14,
-        16,
-        16,
-        11,
-        16,
-        100
+        97,
+        85,
+        97,
+        100,
+        71,
+        97,
+        79,
+        0
       ]
     },
     "govee-rgbic-neon-rope-light-2": {
-      "delta": -8,
+      "delta": -26,
       "label": "Steady",
-      "score": -0.18031691399158684,
-      "confidence": "medium",
+      "score": -0.5608236019342258,
+      "confidence": "low",
       "series": [
-        17,
-        16,
-        14,
-        16,
-        16,
-        11,
-        16,
-        100
+        97,
+        85,
+        97,
+        100,
+        71,
+        97,
+        79,
+        0
       ]
     },
     "nanoleaf-blocks-starter-kit": {
-      "delta": -8,
+      "delta": -26,
       "label": "Steady",
-      "score": -0.18031691399158684,
-      "confidence": "medium",
+      "score": -0.5608236019342258,
+      "confidence": "low",
       "series": [
-        17,
-        16,
-        14,
-        16,
-        16,
-        11,
-        16,
-        100
+        97,
+        85,
+        97,
+        100,
+        71,
+        97,
+        79,
+        0
       ]
     },
     "philips-hue-play-hdmi-sync-box-8k": {
-      "delta": -8,
+      "delta": -26,
       "label": "Steady",
-      "score": -0.18031691399158684,
-      "confidence": "medium",
+      "score": -0.5608236019342258,
+      "confidence": "low",
       "series": [
-        17,
-        16,
-        14,
-        16,
-        16,
-        11,
-        16,
-        100
+        97,
+        85,
+        97,
+        100,
+        71,
+        97,
+        79,
+        0
       ]
     },
     "eufy-x10-pro-omni": {
-      "delta": 10,
+      "delta": 9,
       "label": "Steady",
-      "score": 0.7434602186822553,
+      "score": 0.4206742468462084,
       "confidence": "medium",
       "series": [
-        33,
         27,
         21,
-        29,
+        28,
         34,
         100,
-        35,
-        2
+        34,
+        25,
+        0
       ]
     },
     "dreame-x50-ultra": {
-      "delta": 10,
+      "delta": 9,
       "label": "Steady",
-      "score": 0.7434602186822553,
+      "score": 0.4206742468462084,
       "confidence": "medium",
       "series": [
-        33,
         27,
         21,
-        29,
+        28,
         34,
         100,
-        35,
-        2
+        34,
+        25,
+        0
       ]
     },
     "roborock-saros-10": {
-      "delta": 10,
+      "delta": 9,
       "label": "Steady",
-      "score": 0.7434602186822553,
+      "score": 0.4206742468462084,
       "confidence": "medium",
       "series": [
-        33,
         27,
         21,
-        29,
+        28,
         34,
         100,
-        35,
-        2
+        34,
+        25,
+        0
       ]
     },
     "ecovacs-winbot-w2-pro-omni": {
-      "delta": -90,
+      "delta": 0,
       "label": "Steady",
-      "score": -0.6702523265040595,
-      "confidence": "low",
+      "score": 0,
+      "confidence": "none",
       "series": [
         0,
         0,
@@ -463,576 +463,576 @@
     "switchbot-lock-ultra": {
       "delta": -57,
       "label": "Steady",
-      "score": -1.1464413980792554,
+      "score": -1.1494415776914229,
       "confidence": "medium",
       "series": [
+        80,
+        59,
+        85,
         100,
-        12,
-        9,
-        13,
-        16,
-        14,
-        14,
-        1
+        87,
+        87,
+        97,
+        2
       ]
     },
     "aqara-smart-lock-u300": {
       "delta": -57,
       "label": "Steady",
-      "score": -1.1464413980792554,
+      "score": -1.1494415776914229,
       "confidence": "medium",
       "series": [
+        80,
+        59,
+        85,
         100,
-        12,
-        9,
-        13,
-        16,
-        14,
-        14,
-        1
+        87,
+        87,
+        97,
+        2
       ]
     },
     "aqara-hub-m3": {
-      "delta": 47,
-      "label": "Steady",
-      "score": -0.06181722138734394,
+      "delta": 56,
+      "label": "Rising",
+      "score": -0.22006996362222894,
       "confidence": "medium",
       "series": [
-        17,
         16,
         100,
-        18,
+        17,
         16,
         18,
-        15,
+        14,
+        16,
         0
       ]
     },
     "switchbot-hub-3": {
-      "delta": 47,
-      "label": "Steady",
-      "score": -0.06181722138734394,
+      "delta": 56,
+      "label": "Rising",
+      "score": -0.22006996362222894,
       "confidence": "medium",
       "series": [
-        17,
         16,
         100,
-        18,
+        17,
         16,
         18,
-        15,
+        14,
+        16,
         0
       ]
     },
     "xgimi-mogo-4-laser": {
-      "delta": -20,
+      "delta": -11,
       "label": "Steady",
-      "score": -0.33871882340676485,
+      "score": 0.31068568603450664,
       "confidence": "medium",
       "series": [
-        31,
         12,
         21,
-        31,
+        33,
         100,
         27,
+        30,
         36,
         0
       ]
     },
     "anker-nebula-capsule-3-laser": {
-      "delta": -20,
+      "delta": -11,
       "label": "Steady",
-      "score": -0.33871882340676485,
+      "score": 0.31068568603450664,
       "confidence": "medium",
       "series": [
-        31,
         12,
         21,
-        31,
+        33,
         100,
         27,
+        30,
         36,
         0
       ]
     },
     "dangbei-atom": {
-      "delta": -20,
+      "delta": -11,
       "label": "Steady",
-      "score": -0.33871882340676485,
+      "score": 0.31068568603450664,
       "confidence": "medium",
       "series": [
-        31,
         12,
         21,
-        31,
+        33,
         100,
         27,
+        30,
         36,
         0
       ]
     },
     "xgimi-vibe-one": {
-      "delta": -25,
-      "label": "Steady",
-      "score": 0.3879262285469565,
+      "delta": 241,
+      "label": "Viral",
+      "score": 1.544319467310936,
       "confidence": "medium",
       "series": [
-        28,
-        11,
-        39,
-        55,
+        4,
+        15,
+        19,
         100,
-        51,
-        56,
-        3
+        19,
+        22,
+        16,
+        2
       ]
     },
     "samsung-the-freestyle-plus-2026": {
-      "delta": -25,
-      "label": "Steady",
-      "score": 0.3879262285469565,
+      "delta": 241,
+      "label": "Viral",
+      "score": 1.544319467310936,
       "confidence": "medium",
       "series": [
-        28,
-        11,
-        39,
-        55,
+        4,
+        15,
+        19,
         100,
-        51,
-        56,
-        3
+        19,
+        22,
+        16,
+        2
       ]
     },
     "elite-yard-master-2-100": {
-      "delta": -38,
+      "delta": -41,
       "label": "Steady",
-      "score": 0.1025378034624349,
+      "score": -0.19047624834829405,
       "confidence": "medium",
       "series": [
-        79,
-        84,
-        74,
+        80,
+        76,
         100,
-        62,
-        78,
-        74,
-        10
+        64,
+        81,
+        76,
+        84,
+        7
       ]
     },
     "anker-maggo-10k": {
-      "delta": -48,
+      "delta": -56,
       "label": "Steady",
-      "score": -1.7989019368563681,
+      "score": -2.176503567077508,
       "confidence": "low",
       "series": [
-        67,
         100,
         50,
         100,
         50,
         75,
         25,
+        75,
         0
       ]
     },
     "anker-prime-26k-300w-power-bank": {
-      "delta": -48,
+      "delta": -56,
       "label": "Steady",
-      "score": -1.7989019368563681,
+      "score": -2.176503567077508,
       "confidence": "low",
       "series": [
-        67,
         100,
         50,
         100,
         50,
         75,
         25,
+        75,
         0
       ]
     },
     "anker-prime-100w": {
-      "delta": 46,
-      "label": "Steady",
-      "score": 0.6199384790903322,
+      "delta": 358,
+      "label": "Viral",
+      "score": 1.4940647652744865,
       "confidence": "medium",
       "series": [
-        37,
-        29,
-        34,
-        52,
+        23,
+        23,
+        44,
+        90,
+        38,
+        70,
         100,
-        48,
-        77,
-        47
+        2
       ]
     },
     "ugreen-nexode-100w-3-port": {
-      "delta": 46,
-      "label": "Steady",
-      "score": 0.6199384790903322,
+      "delta": 358,
+      "label": "Viral",
+      "score": 1.4940647652744865,
       "confidence": "medium",
       "series": [
-        37,
-        29,
-        34,
-        52,
+        23,
+        23,
+        44,
+        90,
+        38,
+        70,
         100,
-        48,
-        77,
-        47
+        2
       ]
     },
     "belkin-boostcharge-pro-3-in-1-qi2-pad": {
       "delta": -12,
       "label": "Steady",
-      "score": 0.3817050408010503,
+      "score": 0.22303951481322945,
       "confidence": "low",
       "series": [
-        82,
-        96,
-        81,
-        96,
+        88,
+        74,
+        88,
+        92,
+        66,
+        84,
         100,
-        72,
-        91,
         0
       ]
     },
     "esr-halolock-ring": {
       "delta": -12,
       "label": "Steady",
-      "score": 0.3817050408010503,
+      "score": 0.22303951481322945,
       "confidence": "low",
       "series": [
-        82,
-        96,
-        81,
-        96,
+        88,
+        74,
+        88,
+        92,
+        66,
+        84,
         100,
-        72,
-        91,
         0
       ]
     },
     "sansai-au-travel-adapter": {
-      "delta": -15,
+      "delta": -14,
       "label": "Steady",
-      "score": 0.18862554880144958,
+      "score": 0.08281965738926947,
       "confidence": "low",
       "series": [
-        80,
         81,
         78,
         100,
         88,
         83,
         88,
+        89,
         0
       ]
     },
     "segway-e3-pro": {
-      "delta": -8,
+      "delta": 2,
       "label": "Steady",
-      "score": 0.608662392619283,
+      "score": 0.977303724882179,
       "confidence": "low",
       "series": [
-        80,
-        60,
-        40,
+        43,
+        29,
+        71,
+        14,
+        57,
+        29,
         100,
-        20,
-        80,
-        40,
         0
       ]
     },
     "niu-kqi-300x": {
-      "delta": -8,
+      "delta": 2,
       "label": "Steady",
-      "score": 0.608662392619283,
+      "score": 0.977303724882179,
       "confidence": "low",
       "series": [
-        80,
-        60,
-        40,
+        43,
+        29,
+        71,
+        14,
+        57,
+        29,
         100,
-        20,
-        80,
-        40,
         0
       ]
     },
     "segway-ninebot-kickscooter-f3": {
-      "delta": -8,
+      "delta": 2,
       "label": "Steady",
-      "score": 0.608662392619283,
+      "score": 0.977303724882179,
       "confidence": "low",
       "series": [
-        80,
-        60,
-        40,
+        43,
+        29,
+        71,
+        14,
+        57,
+        29,
         100,
-        20,
-        80,
-        40,
         0
       ]
     },
     "omnilux-contour-face": {
-      "delta": -29,
+      "delta": -35,
       "label": "Steady",
-      "score": 0.33473793490962694,
+      "score": 0.03341092117917002,
       "confidence": "medium",
       "series": [
-        50,
-        62,
-        66,
-        72,
+        81,
+        87,
+        94,
+        88,
         100,
-        76,
-        77,
-        28
+        83,
+        72,
+        57
       ]
     },
     "therabody-theraface-mask": {
-      "delta": -29,
+      "delta": -35,
       "label": "Steady",
-      "score": 0.33473793490962694,
+      "score": 0.03341092117917002,
       "confidence": "medium",
       "series": [
-        50,
-        62,
-        66,
-        72,
+        81,
+        87,
+        94,
+        88,
         100,
-        76,
-        77,
-        28
+        83,
+        72,
+        57
       ]
     },
     "currentbody-skin-led-mask-series-3": {
-      "delta": -29,
+      "delta": -35,
       "label": "Steady",
-      "score": 0.33473793490962694,
+      "score": 0.03341092117917002,
       "confidence": "medium",
       "series": [
-        50,
-        62,
-        66,
-        72,
+        81,
+        87,
+        94,
+        88,
         100,
-        76,
-        77,
-        28
+        83,
+        72,
+        57
       ]
     },
     "shark-cryoglow": {
-      "delta": -29,
+      "delta": -35,
       "label": "Steady",
-      "score": 0.33473793490962694,
+      "score": 0.03341092117917002,
       "confidence": "medium",
       "series": [
-        50,
-        62,
-        66,
-        72,
+        81,
+        87,
+        94,
+        88,
         100,
-        76,
-        77,
-        28
+        83,
+        72,
+        57
       ]
     },
     "withings-body-smart": {
-      "delta": 10,
+      "delta": 4,
       "label": "Steady",
-      "score": 0.12321053166404207,
+      "score": -0.051749049893361584,
       "confidence": "medium",
       "series": [
-        18,
-        17,
+        12,
         100,
-        20,
-        61,
-        21,
-        22,
+        14,
+        13,
+        14,
+        15,
+        13,
         0
       ]
     },
     "hyperice-normatec-elite": {
-      "delta": -37,
+      "delta": -31,
       "label": "Steady",
-      "score": -0.027405230188478902,
+      "score": -0.05313596881703553,
       "confidence": "medium",
       "series": [
+        53,
+        59,
+        60,
         100,
-        15,
-        16,
-        17,
-        29,
-        16,
-        18,
-        0
+        55,
+        67,
+        59,
+        39
       ]
     },
     "bambu-a1-mini": {
       "delta": -21,
       "label": "Steady",
-      "score": -0.222462217777174,
+      "score": -0.35865365922053527,
       "confidence": "medium",
       "series": [
-        98,
         82,
         88,
         100,
         87,
         87,
         88,
+        82,
         0
       ]
     },
     "creality-k2": {
       "delta": -21,
       "label": "Steady",
-      "score": -0.222462217777174,
+      "score": -0.35865365922053527,
       "confidence": "medium",
       "series": [
-        98,
         82,
         88,
         100,
         87,
         87,
         88,
+        82,
         0
       ]
     },
     "flipper-zero": {
       "delta": -6,
       "label": "Steady",
-      "score": -0.08873661071284394,
+      "score": -0.258131998174715,
       "confidence": "medium",
       "series": [
-        14,
         12,
-        14,
-        14,
+        15,
+        15,
         15,
         100,
-        14,
+        15,
+        11,
         0
       ]
     },
     "raspberry-pi-5-desktop-kit-8gb": {
       "delta": -6,
       "label": "Steady",
-      "score": -0.08873661071284394,
+      "score": -0.258131998174715,
       "confidence": "medium",
       "series": [
-        14,
         12,
-        14,
-        14,
+        15,
+        15,
         15,
         100,
-        14,
+        15,
+        11,
         0
       ]
     },
     "plaud-notepin-s": {
-      "delta": -18,
+      "delta": -19,
       "label": "Steady",
-      "score": 0.5970161782425369,
+      "score": 0.06131160010223535,
       "confidence": "medium",
       "series": [
-        58,
-        73,
-        55,
-        51,
-        83,
+        43,
+        33,
+        34,
+        40,
         100,
-        46,
-        9
+        29,
+        55,
+        6
       ]
     },
     "plaud-note-pro": {
-      "delta": -18,
+      "delta": -19,
       "label": "Steady",
-      "score": 0.5970161782425369,
+      "score": 0.06131160010223535,
       "confidence": "medium",
       "series": [
-        58,
-        73,
-        55,
-        51,
-        83,
+        43,
+        33,
+        34,
+        40,
         100,
-        46,
-        9
+        29,
+        55,
+        6
       ]
     },
     "dji-osmo-pocket-3": {
       "delta": -47,
       "label": "Steady",
-      "score": -0.28957255570842544,
+      "score": -0.3926134539934453,
       "confidence": "medium",
       "series": [
-        86,
         83,
         85,
         100,
         100,
         84,
         80,
+        76,
         0
       ]
     },
     "insta360-x5": {
-      "delta": 24,
+      "delta": 31,
       "label": "Steady",
-      "score": 2.501009992711032,
+      "score": 2.537286812439987,
       "confidence": "low",
       "series": [
-        17,
         20,
         12,
         17,
         24,
         100,
         60,
+        36,
         0
       ]
     },
     "keychron-k2-he": {
-      "delta": -10,
+      "delta": -11,
       "label": "Steady",
-      "score": 0.4615258866682857,
+      "score": 0.24714902034218875,
       "confidence": "low",
       "series": [
-        86,
         78,
         74,
         84,
         91,
         91,
         100,
+        87,
         0
       ]
     },
     "chipolo-pop": {
-      "delta": -24,
+      "delta": -28,
       "label": "Steady",
-      "score": 1.056669985021403,
+      "score": 0.6230912392976372,
       "confidence": "medium",
       "series": [
-        33,
         67,
         67,
         67,
         100,
         33,
         67,
+        33,
         0
       ]
     }
@@ -1042,30 +1042,30 @@
       "id": "smart-ring",
       "label": "Smart rings",
       "section": "Wearables",
-      "delta": 274,
+      "delta": 240,
       "trendLabel": "Viral",
-      "score": 0.018402783160787584,
+      "score": -0.6185076183622884,
       "confidence": "medium",
       "series": [
+        14,
         17,
         15,
-        18,
-        16,
         100,
-        12,
-        24,
-        24
+        11,
+        13,
+        35,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 332,
-          "prior7": 657,
-          "growth": -0.4946727549467275
+          "last7": 330,
+          "prior7": 670,
+          "growth": -0.5074626865671642
         },
         "hackernews": {
-          "last7": 51,
+          "last7": 46,
           "prior7": 5,
-          "growth": 9.2
+          "growth": 8.2
         },
         "reddit": null,
         "tiwib": null
@@ -1075,30 +1075,30 @@
       "id": "smart-glasses",
       "label": "Smart glasses",
       "section": "Wearables",
-      "delta": 27,
+      "delta": 38,
       "trendLabel": "Steady",
-      "score": -0.7424429110634281,
+      "score": -0.726983907764468,
       "confidence": "medium",
       "series": [
-        42,
-        22,
-        28,
-        84,
-        34,
+        21,
+        27,
+        78,
+        33,
         100,
-        24,
-        3
+        23,
+        30,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1120,
-          "prior7": 1893,
-          "growth": -0.40834653988378233
+          "last7": 1147,
+          "prior7": 1816,
+          "growth": -0.3683920704845815
         },
         "hackernews": {
-          "last7": 209,
-          "prior7": 80,
-          "growth": 1.6125
+          "last7": 204,
+          "prior7": 71,
+          "growth": 1.8732394366197183
         },
         "reddit": null,
         "tiwib": null
@@ -1108,25 +1108,25 @@
       "id": "fitness-band",
       "label": "Fitness bands",
       "section": "Wearables",
-      "delta": -30,
+      "delta": 0,
       "trendLabel": "Steady",
-      "score": -0.6950645093344416,
+      "score": 0.8683307086965801,
       "confidence": "low",
       "series": [
-        69,
         19,
         100,
         38,
         63,
         63,
         56,
+        94,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 54,
-          "prior7": 77,
-          "growth": -0.2987012987012987
+          "last7": 66,
+          "prior7": 66,
+          "growth": 0
         },
         "hackernews": null,
         "reddit": null,
@@ -1137,25 +1137,25 @@
       "id": "smartwatch",
       "label": "Health watches",
       "section": "Wearables",
-      "delta": -30,
+      "delta": -25,
       "trendLabel": "Steady",
-      "score": -0.6855868709191698,
+      "score": -0.4861143579162113,
       "confidence": "low",
       "series": [
-        68,
         57,
         99,
         100,
         65,
         74,
         71,
+        75,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1022,
-          "prior7": 1454,
-          "growth": -0.297111416781293
+          "last7": 1061,
+          "prior7": 1412,
+          "growth": -0.24858356940509915
         },
         "hackernews": null,
         "reddit": null,
@@ -1166,25 +1166,25 @@
       "id": "ai-wearable",
       "label": "AI wearables",
       "section": "Wearables",
-      "delta": 84,
+      "delta": 86,
       "trendLabel": "Rising",
-      "score": -0.23902629483950094,
+      "score": -0.3644445043635945,
       "confidence": "medium",
       "series": [
-        21,
         13,
-        13,
-        19,
+        14,
+        20,
         26,
         100,
         15,
-        30
+        45,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 443,
-          "prior7": 671,
-          "growth": -0.33979135618479883
+          "last7": 451,
+          "prior7": 648,
+          "growth": -0.30401234567901236
         },
         "hackernews": {
           "last7": 16,
@@ -1201,23 +1201,23 @@
       "section": "Audio",
       "delta": -16,
       "trendLabel": "Steady",
-      "score": 0.10533863219425339,
+      "score": 0.010900993611299346,
       "confidence": "low",
       "series": [
-        95,
         79,
         77,
         87,
         100,
         92,
         80,
+        97,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1621,
-          "prior7": 1940,
-          "growth": -0.16443298969072165
+          "last7": 1676,
+          "prior7": 1989,
+          "growth": -0.15736551030668677
         },
         "hackernews": null,
         "reddit": null,
@@ -1228,25 +1228,25 @@
       "id": "portable-speaker",
       "label": "Portable speakers",
       "section": "Audio",
-      "delta": -39,
+      "delta": -43,
       "trendLabel": "Steady",
-      "score": -1.2194455593680855,
+      "score": -1.461909888982894,
       "confidence": "low",
       "series": [
-        76,
         100,
         48,
         71,
         81,
         71,
         67,
+        95,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 92,
-          "prior7": 150,
-          "growth": -0.38666666666666666
+          "last7": 91,
+          "prior7": 159,
+          "growth": -0.4276729559748428
         },
         "hackernews": null,
         "reddit": null,
@@ -1257,25 +1257,25 @@
       "id": "indoor-camera",
       "label": "Indoor cameras",
       "section": "Smart home",
-      "delta": -26,
+      "delta": -24,
       "trendLabel": "Steady",
-      "score": -0.4831824025036075,
+      "score": -0.41650397995458643,
       "confidence": "low",
       "series": [
-        76,
         58,
         51,
         59,
         73,
         65,
         100,
+        58,
         0
       ],
       "sources": {
         "wikipedia": {
           "last7": 350,
-          "prior7": 475,
-          "growth": -0.2631578947368421
+          "prior7": 458,
+          "growth": -0.23580786026200873
         },
         "hackernews": null,
         "reddit": null,
@@ -1286,31 +1286,27 @@
       "id": "light-strip",
       "label": "Smart lighting",
       "section": "Smart home",
-      "delta": -8,
+      "delta": -26,
       "trendLabel": "Steady",
-      "score": -0.18031691399158684,
-      "confidence": "medium",
+      "score": -0.5608236019342258,
+      "confidence": "low",
       "series": [
-        17,
-        16,
-        14,
-        16,
-        16,
-        11,
-        16,
-        100
+        97,
+        85,
+        97,
+        100,
+        71,
+        97,
+        79,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 186,
-          "prior7": 237,
-          "growth": -0.21518987341772153
+          "last7": 180,
+          "prior7": 244,
+          "growth": -0.26229508196721313
         },
-        "hackernews": {
-          "last7": 1,
-          "prior7": 0,
-          "growth": 0.2
-        },
+        "hackernews": null,
         "reddit": null,
         "tiwib": null
       }
@@ -1319,30 +1315,30 @@
       "id": "robot-vacuum",
       "label": "Robot vacuums",
       "section": "Smart home",
-      "delta": 10,
+      "delta": 9,
       "trendLabel": "Steady",
-      "score": 0.7434602186822553,
+      "score": 0.4206742468462084,
       "confidence": "medium",
       "series": [
-        33,
         27,
         21,
-        29,
+        28,
         34,
         100,
-        35,
-        2
+        34,
+        25,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 501,
-          "prior7": 494,
-          "growth": 0.01417004048582996
+          "last7": 498,
+          "prior7": 503,
+          "growth": -0.009940357852882704
         },
         "hackernews": {
-          "last7": 262,
-          "prior7": 204,
-          "growth": 0.28431372549019607
+          "last7": 255,
+          "prior7": 199,
+          "growth": 0.2814070351758794
         },
         "reddit": null,
         "tiwib": null
@@ -1352,10 +1348,10 @@
       "id": "window-robot",
       "label": "Window robots",
       "section": "Smart home",
-      "delta": -90,
+      "delta": 0,
       "trendLabel": "Steady",
-      "score": -0.6702523265040595,
-      "confidence": "low",
+      "score": 0,
+      "confidence": "none",
       "series": [
         0,
         0,
@@ -1368,11 +1364,7 @@
       ],
       "sources": {
         "wikipedia": null,
-        "hackernews": {
-          "last7": 0,
-          "prior7": 12,
-          "growth": -1
-        },
+        "hackernews": null,
         "reddit": null,
         "tiwib": null
       }
@@ -1383,28 +1375,28 @@
       "section": "Smart home",
       "delta": -57,
       "trendLabel": "Steady",
-      "score": -1.1464413980792554,
+      "score": -1.1494415776914229,
       "confidence": "medium",
       "series": [
+        80,
+        59,
+        85,
         100,
-        12,
-        9,
-        13,
-        16,
-        14,
-        14,
-        1
+        87,
+        87,
+        97,
+        2
       ],
       "sources": {
         "wikipedia": {
-          "last7": 129,
-          "prior7": 222,
-          "growth": -0.4189189189189189
+          "last7": 132,
+          "prior7": 224,
+          "growth": -0.4107142857142857
         },
         "hackernews": {
-          "last7": 95,
-          "prior7": 763,
-          "growth": -0.8754914809960681
+          "last7": 78,
+          "prior7": 760,
+          "growth": -0.8973684210526316
         },
         "reddit": null,
         "tiwib": null
@@ -1414,30 +1406,30 @@
       "id": "matter-hub",
       "label": "Matter hubs",
       "section": "Smart home",
-      "delta": 47,
-      "trendLabel": "Steady",
-      "score": -0.06181722138734394,
+      "delta": 56,
+      "trendLabel": "Rising",
+      "score": -0.22006996362222894,
       "confidence": "medium",
       "series": [
-        17,
         16,
         100,
-        18,
+        17,
         16,
         18,
-        15,
+        14,
+        16,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1447,
-          "prior7": 1924,
-          "growth": -0.24792099792099792
+          "last7": 1451,
+          "prior7": 1899,
+          "growth": -0.23591363875724064
         },
         "hackernews": {
           "last7": 477,
-          "prior7": 164,
-          "growth": 1.9085365853658536
+          "prior7": 152,
+          "growth": 2.138157894736842
         },
         "reddit": null,
         "tiwib": null
@@ -1447,30 +1439,30 @@
       "id": "laser-projector",
       "label": "Laser projectors",
       "section": "Home cinema",
-      "delta": -20,
+      "delta": -11,
       "trendLabel": "Steady",
-      "score": -0.33871882340676485,
+      "score": 0.31068568603450664,
       "confidence": "medium",
       "series": [
-        31,
         12,
         21,
-        31,
+        33,
         100,
         27,
+        30,
         36,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 196,
-          "prior7": 259,
-          "growth": -0.24324324324324326
+          "last7": 230,
+          "prior7": 236,
+          "growth": -0.025423728813559324
         },
         "hackernews": {
-          "last7": 43,
-          "prior7": 49,
-          "growth": -0.12244897959183673
+          "last7": 40,
+          "prior7": 55,
+          "growth": -0.2727272727272727
         },
         "reddit": null,
         "tiwib": null
@@ -1480,30 +1472,30 @@
       "id": "battery-projector",
       "label": "Battery projectors",
       "section": "Home cinema",
-      "delta": -25,
-      "trendLabel": "Steady",
-      "score": 0.3879262285469565,
+      "delta": 241,
+      "trendLabel": "Viral",
+      "score": 1.544319467310936,
       "confidence": "medium",
       "series": [
-        28,
-        11,
-        39,
-        55,
+        4,
+        15,
+        19,
         100,
-        51,
-        56,
-        3
+        19,
+        22,
+        16,
+        2
       ],
       "sources": {
         "wikipedia": {
-          "last7": 45,
-          "prior7": 47,
-          "growth": -0.04
+          "last7": 48,
+          "prior7": 42,
+          "growth": 0.12
         },
         "hackernews": {
-          "last7": 41,
-          "prior7": 128,
-          "growth": -0.6796875
+          "last7": 38,
+          "prior7": 3,
+          "growth": 7
         },
         "reddit": null,
         "tiwib": null
@@ -1513,30 +1505,30 @@
       "id": "projector-screen",
       "label": "Projector screens",
       "section": "Home cinema",
-      "delta": -38,
+      "delta": -41,
       "trendLabel": "Steady",
-      "score": 0.1025378034624349,
+      "score": -0.19047624834829405,
       "confidence": "medium",
       "series": [
-        79,
-        84,
-        74,
+        80,
+        76,
         100,
-        62,
-        78,
-        74,
-        10
+        64,
+        81,
+        76,
+        84,
+        7
       ],
       "sources": {
         "wikipedia": {
-          "last7": 317,
-          "prior7": 353,
-          "growth": -0.10198300283286119
+          "last7": 312,
+          "prior7": 365,
+          "growth": -0.14520547945205478
         },
         "hackernews": {
-          "last7": 7,
-          "prior7": 135,
-          "growth": -0.9481481481481482
+          "last7": 6,
+          "prior7": 130,
+          "growth": -0.9538461538461539
         },
         "reddit": null,
         "tiwib": null
@@ -1546,25 +1538,25 @@
       "id": "qi2-power-bank",
       "label": "Qi2 power banks",
       "section": "Power",
-      "delta": -48,
+      "delta": -56,
       "trendLabel": "Steady",
-      "score": -1.7989019368563681,
+      "score": -2.176503567077508,
       "confidence": "low",
       "series": [
-        67,
         100,
         50,
         100,
         50,
         75,
         25,
+        75,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 48,
-          "prior7": 93,
-          "growth": -0.4838709677419355
+          "last7": 45,
+          "prior7": 102,
+          "growth": -0.5588235294117647
         },
         "hackernews": null,
         "reddit": null,
@@ -1575,30 +1567,30 @@
       "id": "gan-charger",
       "label": "GaN chargers",
       "section": "Power",
-      "delta": 46,
-      "trendLabel": "Steady",
-      "score": 0.6199384790903322,
+      "delta": 358,
+      "trendLabel": "Viral",
+      "score": 1.4940647652744865,
       "confidence": "medium",
       "series": [
-        37,
-        29,
-        34,
-        52,
+        23,
+        23,
+        44,
+        90,
+        38,
+        70,
         100,
-        48,
-        77,
-        47
+        2
       ],
       "sources": {
         "wikipedia": {
-          "last7": 441,
-          "prior7": 470,
-          "growth": -0.06170212765957447
+          "last7": 466,
+          "prior7": 463,
+          "growth": 0.0064794816414686825
         },
         "hackernews": {
-          "last7": 1610,
-          "prior7": 642,
-          "growth": 1.5077881619937694
+          "last7": 1584,
+          "prior7": 135,
+          "growth": 10.733333333333333
         },
         "reddit": null,
         "tiwib": null
@@ -1610,23 +1602,23 @@
       "section": "Power",
       "delta": -12,
       "trendLabel": "Steady",
-      "score": 0.3817050408010503,
+      "score": 0.22303951481322945,
       "confidence": "low",
       "series": [
-        82,
-        96,
-        81,
-        96,
+        88,
+        74,
+        88,
+        92,
+        66,
+        84,
         100,
-        72,
-        91,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1098,
-          "prior7": 1245,
-          "growth": -0.1180722891566265
+          "last7": 1124,
+          "prior7": 1275,
+          "growth": -0.11843137254901961
         },
         "hackernews": null,
         "reddit": null,
@@ -1637,25 +1629,25 @@
       "id": "travel-adapter",
       "label": "Travel adapters",
       "section": "Accessories",
-      "delta": -15,
+      "delta": -14,
       "trendLabel": "Steady",
-      "score": 0.18862554880144958,
+      "score": 0.08281965738926947,
       "confidence": "low",
       "series": [
-        80,
         81,
         78,
         100,
         88,
         83,
         88,
+        89,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 2761,
-          "prior7": 3250,
-          "growth": -0.15046153846153845
+          "last7": 2802,
+          "prior7": 3274,
+          "growth": -0.14416615760537568
         },
         "hackernews": null,
         "reddit": null,
@@ -1666,25 +1658,25 @@
       "id": "e-scooter",
       "label": "E-scooters",
       "section": "Mobility",
-      "delta": -8,
+      "delta": 2,
       "trendLabel": "Steady",
-      "score": 0.608662392619283,
+      "score": 0.977303724882179,
       "confidence": "low",
       "series": [
-        80,
-        60,
-        40,
+        43,
+        29,
+        71,
+        14,
+        57,
+        29,
         100,
-        20,
-        80,
-        40,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 17,
-          "prior7": 21,
-          "growth": -0.08
+          "last7": 21,
+          "prior7": 20,
+          "growth": 0.02
         },
         "hackernews": null,
         "reddit": null,
@@ -1695,30 +1687,30 @@
       "id": "led-mask",
       "label": "LED masks",
       "section": "Health",
-      "delta": -29,
+      "delta": -35,
       "trendLabel": "Steady",
-      "score": 0.33473793490962694,
+      "score": 0.03341092117917002,
       "confidence": "medium",
       "series": [
-        50,
-        62,
-        66,
-        72,
+        81,
+        87,
+        94,
+        88,
         100,
-        76,
-        77,
-        28
+        83,
+        72,
+        57
       ],
       "sources": {
         "wikipedia": {
-          "last7": 916,
-          "prior7": 964,
-          "growth": -0.04979253112033195
+          "last7": 899,
+          "prior7": 983,
+          "growth": -0.08545269582909461
         },
         "hackernews": {
-          "last7": 16,
-          "prior7": 72,
-          "growth": -0.7777777777777778
+          "last7": 7,
+          "prior7": 60,
+          "growth": -0.8833333333333333
         },
         "reddit": null,
         "tiwib": null
@@ -1728,30 +1720,30 @@
       "id": "smart-scale",
       "label": "Smart scales",
       "section": "Health",
-      "delta": 10,
+      "delta": 4,
       "trendLabel": "Steady",
-      "score": 0.12321053166404207,
+      "score": -0.051749049893361584,
       "confidence": "medium",
       "series": [
-        18,
-        17,
+        12,
         100,
-        20,
-        61,
-        21,
-        22,
+        14,
+        13,
+        14,
+        15,
+        13,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1175,
-          "prior7": 1388,
-          "growth": -0.15345821325648415
+          "last7": 1197,
+          "prior7": 1397,
+          "growth": -0.14316392269148176
         },
         "hackernews": {
-          "last7": 3,
+          "last7": 2,
           "prior7": 0,
-          "growth": 0.6
+          "growth": 0.4
         },
         "reddit": null,
         "tiwib": null
@@ -1761,30 +1753,30 @@
       "id": "recovery",
       "label": "Recovery gear",
       "section": "Health",
-      "delta": -37,
+      "delta": -31,
       "trendLabel": "Steady",
-      "score": -0.027405230188478902,
+      "score": -0.05313596881703553,
       "confidence": "medium",
       "series": [
+        53,
+        59,
+        60,
         100,
-        15,
-        16,
-        17,
-        29,
-        16,
-        18,
-        0
+        55,
+        67,
+        59,
+        39
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1303,
-          "prior7": 1513,
-          "growth": -0.13879709187045605
+          "last7": 1324,
+          "prior7": 1494,
+          "growth": -0.11378848728246319
         },
         "hackernews": {
-          "last7": 151,
-          "prior7": 919,
-          "growth": -0.8356909684439608
+          "last7": 261,
+          "prior7": 914,
+          "growth": -0.7144420131291028
         },
         "reddit": null,
         "tiwib": null
@@ -1796,23 +1788,23 @@
       "section": "Maker",
       "delta": -21,
       "trendLabel": "Steady",
-      "score": -0.222462217777174,
+      "score": -0.35865365922053527,
       "confidence": "medium",
       "series": [
-        98,
         82,
         88,
         100,
         87,
         87,
         88,
+        82,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 3523,
-          "prior7": 4466,
-          "growth": -0.21115091804746977
+          "last7": 3524,
+          "prior7": 4470,
+          "growth": -0.2116331096196868
         },
         "hackernews": {
           "last7": 0,
@@ -1829,23 +1821,23 @@
       "section": "Maker",
       "delta": -6,
       "trendLabel": "Steady",
-      "score": -0.08873661071284394,
+      "score": -0.258131998174715,
       "confidence": "medium",
       "series": [
-        14,
         12,
-        14,
-        14,
+        15,
+        15,
         15,
         100,
-        14,
+        15,
+        11,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 576,
-          "prior7": 713,
-          "growth": -0.19214586255259467
+          "last7": 571,
+          "prior7": 709,
+          "growth": -0.19464033850493653
         },
         "hackernews": {
           "last7": 1,
@@ -1860,30 +1852,30 @@
       "id": "ai-recorder",
       "label": "AI recorders",
       "section": "Work",
-      "delta": -18,
+      "delta": -19,
       "trendLabel": "Steady",
-      "score": 0.5970161782425369,
+      "score": 0.06131160010223535,
       "confidence": "medium",
       "series": [
-        58,
-        73,
-        55,
-        51,
-        83,
+        43,
+        33,
+        34,
+        40,
         100,
-        46,
-        9
+        29,
+        55,
+        6
       ],
       "sources": {
         "wikipedia": {
-          "last7": 243,
-          "prior7": 241,
-          "growth": 0.008298755186721992
+          "last7": 239,
+          "prior7": 263,
+          "growth": -0.09125475285171103
         },
         "hackernews": {
-          "last7": 85,
-          "prior7": 194,
-          "growth": -0.5618556701030928
+          "last7": 46,
+          "prior7": 74,
+          "growth": -0.3783783783783784
         },
         "reddit": null,
         "tiwib": null
@@ -1895,27 +1887,27 @@
       "section": "Work",
       "delta": -47,
       "trendLabel": "Steady",
-      "score": -0.28957255570842544,
+      "score": -0.3926134539934453,
       "confidence": "medium",
       "series": [
-        86,
         83,
         85,
         100,
         100,
         84,
         80,
+        76,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1282,
-          "prior7": 1600,
-          "growth": -0.19875
+          "last7": 1267,
+          "prior7": 1583,
+          "growth": -0.1996209728363866
         },
         "hackernews": {
           "last7": 0,
-          "prior7": 12,
+          "prior7": 14,
           "growth": -1
         },
         "reddit": null,
@@ -1926,25 +1918,25 @@
       "id": "360-camera",
       "label": "360 cameras",
       "section": "Work",
-      "delta": 24,
+      "delta": 31,
       "trendLabel": "Steady",
-      "score": 2.501009992711032,
+      "score": 2.537286812439987,
       "confidence": "low",
       "series": [
-        17,
         20,
         12,
         17,
         24,
         100,
         60,
+        36,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 271,
-          "prior7": 219,
-          "growth": 0.2374429223744292
+          "last7": 290,
+          "prior7": 222,
+          "growth": 0.3063063063063063
         },
         "hackernews": null,
         "reddit": null,
@@ -1955,25 +1947,25 @@
       "id": "keyboard",
       "label": "Keyboards",
       "section": "Work",
-      "delta": -10,
+      "delta": -11,
       "trendLabel": "Steady",
-      "score": 0.4615258866682857,
+      "score": 0.24714902034218875,
       "confidence": "low",
       "series": [
-        86,
         78,
         74,
         84,
         91,
         91,
         100,
+        87,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 2677,
-          "prior7": 2990,
-          "growth": -0.10468227424749164
+          "last7": 2720,
+          "prior7": 3070,
+          "growth": -0.11400651465798045
         },
         "hackernews": null,
         "reddit": null,
@@ -1984,29 +1976,29 @@
       "id": "finder-tag",
       "label": "Finder tags",
       "section": "Accessories",
-      "delta": -24,
+      "delta": -28,
       "trendLabel": "Steady",
-      "score": 1.056669985021403,
+      "score": 0.6230912392976372,
       "confidence": "medium",
       "series": [
-        33,
         67,
         67,
         67,
         100,
         33,
         67,
+        33,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 12,
-          "prior7": 5,
-          "growth": 0.14
+          "last7": 11,
+          "prior7": 7,
+          "growth": 0.08
         },
         "hackernews": {
           "last7": 0,
-          "prior7": 31,
+          "prior7": 139,
           "growth": -1
         },
         "reddit": null,
