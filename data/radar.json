@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T01:05:24.366Z",
-  "cjGeneratedAt": "2026-11-29T01:05:24.366Z",
+  "generatedAt": "2026-11-30T01:51:22.262Z",
+  "cjGeneratedAt": "2026-11-30T01:51:22.262Z",
   "rate": {
     "usdAud": 1.4996,
     "source": "ecb",
@@ -18,30 +18,30 @@
       "id": "smart-ring",
       "label": "Smart rings",
       "section": "Wearables",
-      "delta": 240,
-      "trendLabel": "Viral",
-      "score": -0.6185076183622884,
+      "delta": 149,
+      "trendLabel": "Trending",
+      "score": 0.037451000881476126,
       "confidence": "medium",
       "series": [
-        14,
         17,
         15,
         100,
         11,
-        13,
+        14,
         35,
-        0
+        16,
+        2
       ],
       "sources": {
         "wikipedia": {
-          "last7": 330,
-          "prior7": 670,
-          "growth": -0.5074626865671642
+          "last7": 346,
+          "prior7": 666,
+          "growth": -0.4804804804804805
         },
         "hackernews": {
-          "last7": 46,
-          "prior7": 5,
-          "growth": 8.2
+          "last7": 45,
+          "prior7": 7,
+          "growth": 5.428571428571429
         },
         "reddit": null,
         "tiwib": null
@@ -51,30 +51,30 @@
       "id": "smart-glasses",
       "label": "Smart glasses",
       "section": "Wearables",
-      "delta": 38,
+      "delta": 31,
       "trendLabel": "Steady",
-      "score": -0.726983907764468,
+      "score": -0.33013638426506436,
       "confidence": "medium",
       "series": [
-        21,
-        27,
+        28,
         78,
-        33,
+        34,
         100,
-        23,
-        30,
-        0
+        24,
+        31,
+        28,
+        5
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1147,
-          "prior7": 1816,
-          "growth": -0.3683920704845815
+          "last7": 1164,
+          "prior7": 1738,
+          "growth": -0.3302646720368239
         },
         "hackernews": {
-          "last7": 204,
-          "prior7": 71,
-          "growth": 1.8732394366197183
+          "last7": 207,
+          "prior7": 80,
+          "growth": 1.5875
         },
         "reddit": null,
         "tiwib": null
@@ -84,25 +84,25 @@
       "id": "fitness-band",
       "label": "Fitness bands",
       "section": "Wearables",
-      "delta": 0,
+      "delta": -21,
       "trendLabel": "Steady",
-      "score": 0.8683307086965801,
+      "score": -0.3659088852663552,
       "confidence": "low",
       "series": [
-        19,
         100,
         38,
         63,
         63,
         56,
         94,
+        63,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 66,
-          "prior7": 66,
-          "growth": 0
+          "last7": 60,
+          "prior7": 76,
+          "growth": -0.21052631578947367
         },
         "hackernews": null,
         "reddit": null,
@@ -113,25 +113,25 @@
       "id": "smartwatch",
       "label": "Health watches",
       "section": "Wearables",
-      "delta": -25,
+      "delta": -28,
       "trendLabel": "Steady",
-      "score": -0.4861143579162113,
+      "score": -0.6595803264691391,
       "confidence": "low",
       "series": [
-        57,
         99,
         100,
         65,
         74,
         71,
         75,
+        75,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1061,
-          "prior7": 1412,
-          "growth": -0.24858356940509915
+          "last7": 1009,
+          "prior7": 1405,
+          "growth": -0.2818505338078292
         },
         "hackernews": null,
         "reddit": null,
@@ -142,30 +142,30 @@
       "id": "ai-wearable",
       "label": "AI wearables",
       "section": "Wearables",
-      "delta": 86,
-      "trendLabel": "Rising",
-      "score": -0.3644445043635945,
+      "delta": 109,
+      "trendLabel": "Trending",
+      "score": 0.28763761026661505,
       "confidence": "medium",
       "series": [
-        13,
-        14,
-        20,
-        26,
+        16,
+        22,
+        28,
         100,
-        15,
-        45,
-        0
+        18,
+        46,
+        19,
+        22
       ],
       "sources": {
         "wikipedia": {
-          "last7": 451,
-          "prior7": 648,
-          "growth": -0.30401234567901236
+          "last7": 465,
+          "prior7": 636,
+          "growth": -0.2688679245283019
         },
         "hackernews": {
-          "last7": 16,
+          "last7": 19,
           "prior7": 0,
-          "growth": 3.2
+          "growth": 3.8
         },
         "reddit": null,
         "tiwib": null
@@ -177,23 +177,23 @@
       "section": "Audio",
       "delta": -16,
       "trendLabel": "Steady",
-      "score": 0.010900993611299346,
+      "score": -0.1440303088499002,
       "confidence": "low",
       "series": [
-        79,
         77,
         87,
         100,
         92,
         80,
         97,
+        83,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1676,
-          "prior7": 1989,
-          "growth": -0.15736551030668677
+          "last7": 1696,
+          "prior7": 2011,
+          "growth": -0.15663848831427152
         },
         "hackernews": null,
         "reddit": null,
@@ -204,25 +204,25 @@
       "id": "portable-speaker",
       "label": "Portable speakers",
       "section": "Audio",
-      "delta": -43,
+      "delta": -33,
       "trendLabel": "Steady",
-      "score": -1.461909888982894,
+      "score": -0.8446451910580494,
       "confidence": "low",
       "series": [
+        45,
+        68,
+        77,
+        68,
+        64,
+        91,
         100,
-        48,
-        71,
-        81,
-        71,
-        67,
-        95,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 91,
-          "prior7": 159,
-          "growth": -0.4276729559748428
+          "last7": 103,
+          "prior7": 153,
+          "growth": -0.32679738562091504
         },
         "hackernews": null,
         "reddit": null,
@@ -233,25 +233,25 @@
       "id": "indoor-camera",
       "label": "Indoor cameras",
       "section": "Smart home",
-      "delta": -24,
+      "delta": -15,
       "trendLabel": "Steady",
-      "score": -0.41650397995458643,
+      "score": -0.12180880954355033,
       "confidence": "low",
       "series": [
-        58,
         51,
         59,
         73,
         65,
         100,
         58,
+        81,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 350,
-          "prior7": 458,
-          "growth": -0.23580786026200873
+          "last7": 376,
+          "prior7": 443,
+          "growth": -0.15124153498871332
         },
         "hackernews": null,
         "reddit": null,
@@ -262,27 +262,31 @@
       "id": "light-strip",
       "label": "Smart lighting",
       "section": "Smart home",
-      "delta": -26,
+      "delta": 3,
       "trendLabel": "Steady",
-      "score": -0.5608236019342258,
-      "confidence": "low",
+      "score": -0.3074766865061939,
+      "confidence": "medium",
       "series": [
-        97,
-        85,
-        97,
-        100,
-        71,
-        97,
-        79,
-        0
+        14,
+        16,
+        16,
+        11,
+        16,
+        13,
+        14,
+        100
       ],
       "sources": {
         "wikipedia": {
-          "last7": 180,
-          "prior7": 244,
-          "growth": -0.26229508196721313
+          "last7": 181,
+          "prior7": 241,
+          "growth": -0.24896265560165975
         },
-        "hackernews": null,
+        "hackernews": {
+          "last7": 3,
+          "prior7": 0,
+          "growth": 0.6
+        },
         "reddit": null,
         "tiwib": null
       }
@@ -291,30 +295,30 @@
       "id": "robot-vacuum",
       "label": "Robot vacuums",
       "section": "Smart home",
-      "delta": 9,
+      "delta": 13,
       "trendLabel": "Steady",
-      "score": 0.4206742468462084,
+      "score": 0.47049415920972176,
       "confidence": "medium",
       "series": [
-        27,
         21,
         28,
         34,
         100,
         34,
-        25,
-        0
+        26,
+        26,
+        2
       ],
       "sources": {
         "wikipedia": {
-          "last7": 498,
-          "prior7": 503,
-          "growth": -0.009940357852882704
+          "last7": 515,
+          "prior7": 487,
+          "growth": 0.057494866529774126
         },
         "hackernews": {
-          "last7": 255,
-          "prior7": 199,
-          "growth": 0.2814070351758794
+          "last7": 259,
+          "prior7": 201,
+          "growth": 0.2885572139303483
         },
         "reddit": null,
         "tiwib": null
@@ -349,30 +353,30 @@
       "id": "smart-lock",
       "label": "Smart locks",
       "section": "Smart home",
-      "delta": -57,
+      "delta": -52,
       "trendLabel": "Steady",
-      "score": -1.1494415776914229,
+      "score": -0.8292869302599872,
       "confidence": "medium",
       "series": [
-        80,
-        59,
-        85,
+        60,
+        86,
         100,
         87,
-        87,
+        88,
         97,
-        2
+        87,
+        3
       ],
       "sources": {
         "wikipedia": {
-          "last7": 132,
-          "prior7": 224,
-          "growth": -0.4107142857142857
+          "last7": 139,
+          "prior7": 207,
+          "growth": -0.3285024154589372
         },
         "hackernews": {
-          "last7": 78,
-          "prior7": 760,
-          "growth": -0.8973684210526316
+          "last7": 90,
+          "prior7": 854,
+          "growth": -0.8946135831381733
         },
         "reddit": null,
         "tiwib": null
@@ -382,30 +386,30 @@
       "id": "matter-hub",
       "label": "Matter hubs",
       "section": "Smart home",
-      "delta": 56,
-      "trendLabel": "Rising",
-      "score": -0.22006996362222894,
+      "delta": -46,
+      "trendLabel": "Steady",
+      "score": -0.4898030779186427,
       "confidence": "medium",
       "series": [
-        16,
         100,
         17,
         16,
         18,
         14,
         16,
+        19,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1451,
-          "prior7": 1899,
-          "growth": -0.23591363875724064
+          "last7": 1493,
+          "prior7": 1861,
+          "growth": -0.19774314884470715
         },
         "hackernews": {
-          "last7": 477,
-          "prior7": 152,
-          "growth": 2.138157894736842
+          "last7": 6,
+          "prior7": 623,
+          "growth": -0.9903691813804173
         },
         "reddit": null,
         "tiwib": null
@@ -415,30 +419,30 @@
       "id": "laser-projector",
       "label": "Laser projectors",
       "section": "Home cinema",
-      "delta": -11,
+      "delta": 4,
       "trendLabel": "Steady",
-      "score": 0.31068568603450664,
+      "score": 0.3794373813815038,
       "confidence": "medium",
       "series": [
-        12,
-        21,
-        33,
+        18,
+        22,
         100,
-        27,
-        30,
-        36,
+        23,
+        32,
+        31,
+        24,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 230,
-          "prior7": 236,
-          "growth": -0.025423728813559324
+          "last7": 239,
+          "prior7": 229,
+          "growth": 0.043668122270742356
         },
         "hackernews": {
-          "last7": 40,
-          "prior7": 55,
-          "growth": -0.2727272727272727
+          "last7": 38,
+          "prior7": 37,
+          "growth": 0.02702702702702703
         },
         "reddit": null,
         "tiwib": null
@@ -448,30 +452,30 @@
       "id": "battery-projector",
       "label": "Battery projectors",
       "section": "Home cinema",
-      "delta": 241,
-      "trendLabel": "Viral",
-      "score": 1.544319467310936,
+      "delta": -17,
+      "trendLabel": "Steady",
+      "score": 0.33725578115374144,
       "confidence": "medium",
       "series": [
-        4,
-        15,
-        19,
+        39,
+        55,
         100,
-        19,
-        22,
-        16,
-        2
+        50,
+        56,
+        31,
+        46,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 48,
-          "prior7": 42,
-          "growth": 0.12
+          "last7": 49,
+          "prior7": 45,
+          "growth": 0.08
         },
         "hackernews": {
-          "last7": 38,
-          "prior7": 3,
-          "growth": 7
+          "last7": 42,
+          "prior7": 128,
+          "growth": -0.671875
         },
         "reddit": null,
         "tiwib": null
@@ -481,30 +485,30 @@
       "id": "projector-screen",
       "label": "Projector screens",
       "section": "Home cinema",
-      "delta": -41,
+      "delta": -40,
       "trendLabel": "Steady",
-      "score": -0.19047624834829405,
+      "score": -0.310319552340244,
       "confidence": "medium",
       "series": [
-        80,
-        76,
+        74,
         100,
-        64,
-        81,
-        76,
-        84,
-        7
+        62,
+        78,
+        74,
+        80,
+        93,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 312,
-          "prior7": 365,
-          "growth": -0.14520547945205478
+          "last7": 316,
+          "prior7": 366,
+          "growth": -0.1366120218579235
         },
         "hackernews": {
-          "last7": 6,
-          "prior7": 130,
-          "growth": -0.9538461538461539
+          "last7": 9,
+          "prior7": 134,
+          "growth": -0.9328358208955224
         },
         "reddit": null,
         "tiwib": null
@@ -514,25 +518,25 @@
       "id": "qi2-power-bank",
       "label": "Qi2 power banks",
       "section": "Power",
-      "delta": -56,
+      "delta": -47,
       "trendLabel": "Steady",
-      "score": -2.176503567077508,
+      "score": -1.4235287720354577,
       "confidence": "low",
       "series": [
-        100,
         50,
         100,
         50,
         75,
         25,
         75,
+        83,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 45,
-          "prior7": 102,
-          "growth": -0.5588235294117647
+          "last7": 49,
+          "prior7": 92,
+          "growth": -0.4673913043478261
         },
         "hackernews": null,
         "reddit": null,
@@ -543,30 +547,30 @@
       "id": "gan-charger",
       "label": "GaN chargers",
       "section": "Power",
-      "delta": 358,
-      "trendLabel": "Viral",
-      "score": 1.4940647652744865,
+      "delta": 88,
+      "trendLabel": "Rising",
+      "score": 0.9216396194468142,
       "confidence": "medium",
       "series": [
-        23,
-        23,
-        44,
+        26,
+        47,
         90,
-        38,
-        70,
+        42,
+        72,
         100,
-        2
+        36,
+        5
       ],
       "sources": {
         "wikipedia": {
-          "last7": 466,
-          "prior7": 463,
-          "growth": 0.0064794816414686825
+          "last7": 482,
+          "prior7": 456,
+          "growth": 0.05701754385964912
         },
         "hackernews": {
-          "last7": 1584,
-          "prior7": 135,
-          "growth": 10.733333333333333
+          "last7": 1667,
+          "prior7": 474,
+          "growth": 2.5168776371308015
         },
         "reddit": null,
         "tiwib": null
@@ -576,25 +580,25 @@
       "id": "magnetic-charging",
       "label": "Magnetic charging",
       "section": "Power",
-      "delta": -12,
+      "delta": -5,
       "trendLabel": "Steady",
-      "score": 0.22303951481322945,
+      "score": 0.29990774562279376,
       "confidence": "low",
       "series": [
-        88,
-        74,
-        88,
-        92,
         66,
-        84,
+        78,
+        82,
+        59,
+        75,
+        89,
         100,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1124,
-          "prior7": 1275,
-          "growth": -0.11843137254901961
+          "last7": 1208,
+          "prior7": 1270,
+          "growth": -0.048818897637795275
         },
         "hackernews": null,
         "reddit": null,
@@ -605,116 +609,25 @@
       "id": "travel-adapter",
       "label": "Travel adapters",
       "section": "Accessories",
-      "delta": -14,
+      "delta": 6,
       "trendLabel": "Steady",
-      "score": 0.08281965738926947,
-      "confidence": "low",
-      "series": [
-        81,
-        78,
-        100,
-        88,
-        83,
-        88,
-        89,
-        0
-      ],
-      "sources": {
-        "wikipedia": {
-          "last7": 2802,
-          "prior7": 3274,
-          "growth": -0.14416615760537568
-        },
-        "hackernews": null,
-        "reddit": null,
-        "tiwib": null
-      }
-    },
-    {
-      "id": "e-scooter",
-      "label": "E-scooters",
-      "section": "Mobility",
-      "delta": 2,
-      "trendLabel": "Steady",
-      "score": 0.977303724882179,
-      "confidence": "low",
-      "series": [
-        43,
-        29,
-        71,
-        14,
-        57,
-        29,
-        100,
-        0
-      ],
-      "sources": {
-        "wikipedia": {
-          "last7": 21,
-          "prior7": 20,
-          "growth": 0.02
-        },
-        "hackernews": null,
-        "reddit": null,
-        "tiwib": null
-      }
-    },
-    {
-      "id": "led-mask",
-      "label": "LED masks",
-      "section": "Health",
-      "delta": -35,
-      "trendLabel": "Steady",
-      "score": 0.03341092117917002,
+      "score": 0.014486916516785395,
       "confidence": "medium",
       "series": [
-        81,
-        87,
-        94,
-        88,
-        100,
-        83,
-        72,
-        57
-      ],
-      "sources": {
-        "wikipedia": {
-          "last7": 899,
-          "prior7": 983,
-          "growth": -0.08545269582909461
-        },
-        "hackernews": {
-          "last7": 7,
-          "prior7": 60,
-          "growth": -0.8833333333333333
-        },
-        "reddit": null,
-        "tiwib": null
-      }
-    },
-    {
-      "id": "smart-scale",
-      "label": "Smart scales",
-      "section": "Health",
-      "delta": 4,
-      "trendLabel": "Steady",
-      "score": -0.051749049893361584,
-      "confidence": "medium",
-      "series": [
-        12,
-        100,
         14,
-        13,
-        14,
+        18,
         15,
-        13,
-        0
+        15,
+        16,
+        16,
+        15,
+        100
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1197,
-          "prior7": 1397,
-          "growth": -0.14316392269148176
+          "last7": 2826,
+          "prior7": 3200,
+          "growth": -0.116875
         },
         "hackernews": {
           "last7": 2,
@@ -726,33 +639,128 @@
       }
     },
     {
-      "id": "recovery",
-      "label": "Recovery gear",
-      "section": "Health",
-      "delta": -31,
+      "id": "e-scooter",
+      "label": "E-scooters",
+      "section": "Mobility",
+      "delta": 12,
       "trendLabel": "Steady",
-      "score": -0.05313596881703553,
-      "confidence": "medium",
+      "score": 0.9950052924167551,
+      "confidence": "low",
       "series": [
-        53,
-        59,
-        60,
+        29,
+        71,
+        14,
+        57,
+        29,
         100,
-        55,
-        67,
-        59,
-        39
+        86,
+        0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1324,
-          "prior7": 1494,
-          "growth": -0.11378848728246319
+          "last7": 25,
+          "prior7": 19,
+          "growth": 0.12
+        },
+        "hackernews": null,
+        "reddit": null,
+        "tiwib": null
+      }
+    },
+    {
+      "id": "led-mask",
+      "label": "LED masks",
+      "section": "Health",
+      "delta": -30,
+      "trendLabel": "Steady",
+      "score": -0.2347407178016057,
+      "confidence": "medium",
+      "series": [
+        67,
+        72,
+        93,
+        77,
+        79,
+        55,
+        100,
+        21
+      ],
+      "sources": {
+        "wikipedia": {
+          "last7": 870,
+          "prior7": 1000,
+          "growth": -0.13
         },
         "hackernews": {
-          "last7": 261,
-          "prior7": 914,
-          "growth": -0.7144420131291028
+          "last7": 21,
+          "prior7": 60,
+          "growth": -0.65
+        },
+        "reddit": null,
+        "tiwib": null
+      }
+    },
+    {
+      "id": "smart-scale",
+      "label": "Smart scales",
+      "section": "Health",
+      "delta": -22,
+      "trendLabel": "Steady",
+      "score": -0.16655398560715431,
+      "confidence": "medium",
+      "series": [
+        100,
+        14,
+        13,
+        14,
+        15,
+        13,
+        13,
+        0
+      ],
+      "sources": {
+        "wikipedia": {
+          "last7": 1219,
+          "prior7": 1391,
+          "growth": -0.12365204888569374
+        },
+        "hackernews": {
+          "last7": 0,
+          "prior7": 2,
+          "growth": -0.4
+        },
+        "reddit": null,
+        "tiwib": null
+      }
+    },
+    {
+      "id": "recovery",
+      "label": "Recovery gear",
+      "section": "Health",
+      "delta": -20,
+      "trendLabel": "Steady",
+      "score": 0.0015443369303035082,
+      "confidence": "medium",
+      "series": [
+        39,
+        39,
+        62,
+        36,
+        44,
+        39,
+        100,
+        1
+      ],
+      "sources": {
+        "wikipedia": {
+          "last7": 1358,
+          "prior7": 1437,
+          "growth": -0.054975643702157274
+        },
+        "hackernews": {
+          "last7": 462,
+          "prior7": 925,
+          "growth": -0.5005405405405405
         },
         "reddit": null,
         "tiwib": null
@@ -764,23 +772,23 @@
       "section": "Maker",
       "delta": -21,
       "trendLabel": "Steady",
-      "score": -0.35865365922053527,
+      "score": -0.3925530301583622,
       "confidence": "medium",
       "series": [
-        82,
         88,
         100,
         87,
         87,
         88,
         82,
+        81,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 3524,
-          "prior7": 4470,
-          "growth": -0.2116331096196868
+          "last7": 3480,
+          "prior7": 4466,
+          "growth": -0.22077922077922077
         },
         "hackernews": {
           "last7": 0,
@@ -795,25 +803,25 @@
       "id": "dev-board",
       "label": "Dev boards",
       "section": "Maker",
-      "delta": -6,
+      "delta": -10,
       "trendLabel": "Steady",
-      "score": -0.258131998174715,
+      "score": -0.38781373775627026,
       "confidence": "medium",
       "series": [
-        12,
-        15,
-        15,
+        14,
+        14,
         15,
         100,
-        15,
+        14,
         11,
+        12,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 571,
-          "prior7": 709,
-          "growth": -0.19464033850493653
+          "last7": 553,
+          "prior7": 736,
+          "growth": -0.24864130434782608
         },
         "hackernews": {
           "last7": 1,
@@ -828,30 +836,30 @@
       "id": "ai-recorder",
       "label": "AI recorders",
       "section": "Work",
-      "delta": -19,
+      "delta": -16,
       "trendLabel": "Steady",
-      "score": 0.06131160010223535,
+      "score": -0.04557224785759528,
       "confidence": "medium",
       "series": [
-        43,
-        33,
-        34,
-        40,
+        31,
+        32,
+        37,
         100,
-        29,
-        55,
-        6
+        27,
+        51,
+        45,
+        4
       ],
       "sources": {
         "wikipedia": {
-          "last7": 239,
-          "prior7": 263,
-          "growth": -0.09125475285171103
+          "last7": 250,
+          "prior7": 274,
+          "growth": -0.08759124087591241
         },
         "hackernews": {
-          "last7": 46,
-          "prior7": 74,
-          "growth": -0.3783783783783784
+          "last7": 51,
+          "prior7": 72,
+          "growth": -0.2916666666666667
         },
         "reddit": null,
         "tiwib": null
@@ -861,30 +869,30 @@
       "id": "pocket-gimbal",
       "label": "Pocket gimbals",
       "section": "Work",
-      "delta": -47,
+      "delta": -42,
       "trendLabel": "Steady",
-      "score": -0.3926134539934453,
+      "score": -0.45997628358136766,
       "confidence": "medium",
       "series": [
-        83,
         85,
         100,
         100,
         84,
         80,
         76,
-        0
+        69,
+        72
       ],
       "sources": {
         "wikipedia": {
-          "last7": 1267,
-          "prior7": 1583,
-          "growth": -0.1996209728363866
+          "last7": 1229,
+          "prior7": 1530,
+          "growth": -0.19673202614379084
         },
         "hackernews": {
-          "last7": 0,
+          "last7": 2,
           "prior7": 14,
-          "growth": -1
+          "growth": -0.8571428571428571
         },
         "reddit": null,
         "tiwib": null
@@ -894,27 +902,31 @@
       "id": "360-camera",
       "label": "360 cameras",
       "section": "Work",
-      "delta": 31,
-      "trendLabel": "Steady",
-      "score": 2.537286812439987,
-      "confidence": "low",
+      "delta": 87,
+      "trendLabel": "Rising",
+      "score": 2.9090564074532095,
+      "confidence": "medium",
       "series": [
-        20,
-        12,
+        6,
+        8,
+        11,
+        46,
+        28,
         17,
-        24,
-        100,
-        60,
-        36,
-        0
+        22,
+        100
       ],
       "sources": {
         "wikipedia": {
-          "last7": 290,
-          "prior7": 222,
-          "growth": 0.3063063063063063
+          "last7": 332,
+          "prior7": 174,
+          "growth": 0.9080459770114943
         },
-        "hackernews": null,
+        "hackernews": {
+          "last7": 4,
+          "prior7": 0,
+          "growth": 0.8
+        },
         "reddit": null,
         "tiwib": null
       }
@@ -923,25 +935,25 @@
       "id": "keyboard",
       "label": "Keyboards",
       "section": "Work",
-      "delta": -11,
+      "delta": -12,
       "trendLabel": "Steady",
-      "score": 0.24714902034218875,
+      "score": -0.0014677384339522946,
       "confidence": "low",
       "series": [
-        78,
         74,
         84,
         91,
         91,
         100,
         87,
+        74,
         0
       ],
       "sources": {
         "wikipedia": {
           "last7": 2720,
-          "prior7": 3070,
-          "growth": -0.11400651465798045
+          "prior7": 3098,
+          "growth": -0.12201420271142673
         },
         "hackernews": null,
         "reddit": null,
@@ -952,25 +964,25 @@
       "id": "finder-tag",
       "label": "Finder tags",
       "section": "Accessories",
-      "delta": -28,
+      "delta": -32,
       "trendLabel": "Steady",
-      "score": 0.6230912392976372,
+      "score": 0.10593408322355619,
       "confidence": "medium",
       "series": [
-        67,
         67,
         67,
         100,
         33,
         67,
         33,
+        0,
         0
       ],
       "sources": {
         "wikipedia": {
-          "last7": 11,
-          "prior7": 7,
-          "growth": 0.08
+          "last7": 9,
+          "prior7": 8,
+          "growth": 0.02
         },
         "hackernews": {
           "last7": 0,
@@ -1074,9 +1086,103 @@
         "radio"
       ],
       "match": 0.6,
-      "score": 0.556,
-      "why": "AI wearables +86% on Wikipedia and Hacker News; A$57.36 profit a sale at A$139.95; 34 dropshippers list it.",
+      "score": 0.585,
+      "why": "AI wearables +109% on Wikipedia and Hacker News; A$57.36 profit a sale at A$139.95; 34 dropshippers list it.",
       "firstSeen": "2026-11-26",
+      "thin": false
+    },
+    {
+      "pid": "2510120913021646000",
+      "termId": "360-camera",
+      "section": "Work",
+      "name": "Panoramic Motion Camera Anti-shake Camera Panoramic Camera",
+      "image": "https://oss-cf.cjdropshipping.com/product/2025/10/13/02/f6b232f2-eb55-404c-976c-24ef7218ec4c_trans.jpeg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2510120913021646000.html",
+      "listedNum": 56,
+      "cjScope": "category",
+      "variant": {
+        "vid": "2510120913021646200",
+        "name": "Panoramic Motion Camera Anti-shake Camera Panoramic Camera Official Standard",
+        "weightG": 530,
+        "priceUsd": 328.17,
+        "auPlug": false,
+        "variantCount": 1
+      },
+      "freight": {
+        "AU": {
+          "cheapest": {
+            "name": "CJPacket FJTY Eub Special Line",
+            "usd": 13.4,
+            "days": [
+              15,
+              25
+            ]
+          },
+          "fastest": {
+            "name": "CJPacket Sensitive",
+            "usd": 18.46,
+            "days": [
+              4,
+              9
+            ]
+          },
+          "lines": 10
+        },
+        "US": {
+          "cheapest": {
+            "name": "CJPacket Sensitive",
+            "usd": 13.64,
+            "days": [
+              4,
+              9
+            ]
+          },
+          "fastest": {
+            "name": "YunExpress Sensitive",
+            "usd": 14.83,
+            "days": [
+              4,
+              7
+            ]
+          },
+          "lines": 20
+        },
+        "GB": {
+          "cheapest": {
+            "name": "CJPacket Special line",
+            "usd": 9.76,
+            "days": [
+              5,
+              9
+            ]
+          },
+          "fastest": {
+            "name": "YunExpress Sensitive",
+            "usd": 11.35,
+            "days": [
+              4,
+              8
+            ]
+          },
+          "lines": 14
+        }
+      },
+      "money": {
+        "costAud": 492.12,
+        "freightAud": 20.09,
+        "landedAud": 512.21,
+        "retailAud": 1088.95,
+        "marginPct": 0.45038936131135493,
+        "netAud": 445.86,
+        "at2x": 0.4180624371920581,
+        "at3x": 0.6012949640521812,
+        "sectionMedianAud": 286
+      },
+      "flags": [],
+      "match": 0.6,
+      "score": 0.579,
+      "why": "360 cameras +87% on Wikipedia and Hacker News; A$445.86 profit a sale at A$1088.95; 56 dropshippers list it.",
+      "firstSeen": "2026-11-27",
       "thin": false
     },
     {
@@ -1170,293 +1276,9 @@
         "radio"
       ],
       "match": 0.6,
-      "score": 0.51,
-      "why": "AI wearables +86% on Wikipedia and Hacker News; A$49.05 profit a sale at A$118.95; 41 dropshippers list it.",
+      "score": 0.539,
+      "why": "AI wearables +109% on Wikipedia and Hacker News; A$49.05 profit a sale at A$118.95; 41 dropshippers list it.",
       "firstSeen": "2026-11-26",
-      "thin": false
-    },
-    {
-      "pid": "2510120913021646000",
-      "termId": "360-camera",
-      "section": "Work",
-      "name": "Panoramic Motion Camera Anti-shake Camera Panoramic Camera",
-      "image": "https://oss-cf.cjdropshipping.com/product/2025/10/13/02/f6b232f2-eb55-404c-976c-24ef7218ec4c_trans.jpeg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2510120913021646000.html",
-      "listedNum": 56,
-      "cjScope": "category",
-      "variant": {
-        "vid": "2510120913021646200",
-        "name": "Panoramic Motion Camera Anti-shake Camera Panoramic Camera Official Standard",
-        "weightG": 530,
-        "priceUsd": 328.17,
-        "auPlug": false,
-        "variantCount": 1
-      },
-      "freight": {
-        "AU": {
-          "cheapest": {
-            "name": "CJPacket FJTY Eub Special Line",
-            "usd": 13.4,
-            "days": [
-              15,
-              25
-            ]
-          },
-          "fastest": {
-            "name": "CJPacket Sensitive",
-            "usd": 18.46,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "lines": 10
-        },
-        "US": {
-          "cheapest": {
-            "name": "CJPacket Sensitive",
-            "usd": 13.64,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 14.83,
-            "days": [
-              4,
-              7
-            ]
-          },
-          "lines": 20
-        },
-        "GB": {
-          "cheapest": {
-            "name": "CJPacket Special line",
-            "usd": 9.76,
-            "days": [
-              5,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 11.35,
-            "days": [
-              4,
-              8
-            ]
-          },
-          "lines": 14
-        }
-      },
-      "money": {
-        "costAud": 492.12,
-        "freightAud": 20.09,
-        "landedAud": 512.21,
-        "retailAud": 1088.95,
-        "marginPct": 0.45038936131135493,
-        "netAud": 445.86,
-        "at2x": 0.4180624371920581,
-        "at3x": 0.6012949640521812,
-        "sectionMedianAud": 286
-      },
-      "flags": [],
-      "match": 0.6,
-      "score": 0.496,
-      "why": "360 cameras +31% on Wikipedia; A$445.86 profit a sale at A$1088.95; 56 dropshippers list it.",
-      "firstSeen": "2026-11-27",
-      "thin": false
-    },
-    {
-      "pid": "2014577180716077057",
-      "termId": "laser-projector",
-      "section": "Home cinema",
-      "name": "JHT400 Mini Portable Home Projector - Smart Wireless Micro Projector",
-      "image": "https://cf.cjdropshipping.com/6c12cfbb-517f-41ed-acd4-a44224c24c6a.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2014577180716077057.html",
-      "listedNum": 55,
-      "cjScope": "category",
-      "variant": {
-        "vid": "2014577180783185921",
-        "name": "Yellowish Gray",
-        "weightG": 550,
-        "priceUsd": 53,
-        "auPlug": false,
-        "variantCount": 1
-      },
-      "freight": {
-        "AU": {
-          "cheapest": {
-            "name": "CJPacket Eub",
-            "usd": 10.98,
-            "days": [
-              6,
-              10
-            ]
-          },
-          "fastest": {
-            "name": "DHL Official",
-            "usd": 42.02,
-            "days": [
-              4,
-              6
-            ]
-          },
-          "lines": 14
-        },
-        "US": {
-          "cheapest": {
-            "name": "CJPacket Ordinary",
-            "usd": 13.31,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "CJPacket Fast Ordinary",
-            "usd": 18.61,
-            "days": [
-              4,
-              6
-            ]
-          },
-          "lines": 28
-        },
-        "GB": {
-          "cheapest": {
-            "name": "CJPacket Ordinary",
-            "usd": 9.4,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "CJPacket Fast Ordinary",
-            "usd": 10.12,
-            "days": [
-              4,
-              5
-            ]
-          },
-          "lines": 20
-        }
-      },
-      "money": {
-        "costAud": 79.48,
-        "freightAud": 16.47,
-        "landedAud": 95.95,
-        "retailAud": 204.95,
-        "marginPct": 0.45151058794828,
-        "netAud": 84.12,
-        "at2x": 0.41652406876790826,
-        "at3x": 0.6004146379579788,
-        "sectionMedianAud": 1182.5
-      },
-      "flags": [
-        "radio"
-      ],
-      "match": 0.6,
-      "score": 0.468,
-      "why": "Laser projectors -11% on Wikipedia and Hacker News; A$84.12 profit a sale at A$204.95; 55 dropshippers list it.",
-      "firstSeen": "2026-11-29",
-      "thin": false
-    },
-    {
-      "pid": "2084214556704231426",
-      "termId": "laser-projector",
-      "section": "Home cinema",
-      "name": "Portable Home Theater Projector, Mini Projector For Bedroom Gaming Movies",
-      "image": "https://cf.cjdropshipping.com/8485baf9-8c56-45e1-8d65-eb7a4a5dedda.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2084214556704231426.html",
-      "listedNum": 35,
-      "cjScope": "category",
-      "variant": {
-        "vid": "2084214556804894721",
-        "name": "Black",
-        "weightG": 700,
-        "priceUsd": 29.99,
-        "auPlug": false,
-        "variantCount": 2
-      },
-      "freight": {
-        "AU": {
-          "cheapest": {
-            "name": "CJPacket Fast Line",
-            "usd": 15.7,
-            "days": [
-              6,
-              10
-            ]
-          },
-          "fastest": {
-            "name": "DHL Official",
-            "usd": 42.02,
-            "days": [
-              4,
-              6
-            ]
-          },
-          "lines": 11
-        },
-        "US": {
-          "cheapest": {
-            "name": "CJPacket Sensitive",
-            "usd": 16.83,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 18.29,
-            "days": [
-              4,
-              7
-            ]
-          },
-          "lines": 20
-        },
-        "GB": {
-          "cheapest": {
-            "name": "CJPacket Special line",
-            "usd": 11.94,
-            "days": [
-              5,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "DHL Official",
-            "usd": 63.63,
-            "days": [
-              3,
-              7
-            ]
-          },
-          "lines": 15
-        }
-      },
-      "money": {
-        "costAud": 44.97,
-        "freightAud": 23.54,
-        "landedAud": 68.51,
-        "retailAud": 146.95,
-        "marginPct": 0.45302004083021413,
-        "netAud": 60.52,
-        "at2x": 0.4194156940920622,
-        "at3x": 0.6005787569798494,
-        "sectionMedianAud": 1182.5
-      },
-      "flags": [],
-      "match": 0.6,
-      "score": 0.462,
-      "why": "Laser projectors -11% on Wikipedia and Hacker News; A$60.52 profit a sale at A$146.95; 35 dropshippers list it.",
-      "firstSeen": "2026-11-29",
       "thin": false
     },
     {
@@ -1550,52 +1372,52 @@
         "radio"
       ],
       "match": 0.6,
-      "score": 0.448,
-      "why": "360 cameras +31% on Wikipedia; A$91.65 profit a sale at A$223.95; 1 dropshippers list it.",
+      "score": 0.531,
+      "why": "360 cameras +87% on Wikipedia and Hacker News; A$91.65 profit a sale at A$223.95; 1 dropshippers list it.",
       "firstSeen": "2026-11-27",
       "thin": false
     },
     {
-      "pid": "2611280505151602800",
-      "termId": "fitness-band",
-      "section": "Wearables",
-      "name": "1.85 Inch Smart Watch With Bluetooth Calling - Heart Rate Blood Oxygen Monitor Multi-Dial Flashlight Fitness Tracker",
-      "image": "https://cf.cjdropshipping.com/quick/product/e2a5507b-8927-4fb0-9a40-4127ab2c1d76.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2611280505151602800.html",
-      "listedNum": 2,
-      "cjScope": "keyword",
+      "pid": "2084214556704231426",
+      "termId": "battery-projector",
+      "section": "Home cinema",
+      "name": "Portable Home Theater Projector, Mini Projector For Bedroom Gaming Movies",
+      "image": "https://cf.cjdropshipping.com/8485baf9-8c56-45e1-8d65-eb7a4a5dedda.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2084214556704231426.html",
+      "listedNum": 35,
+      "cjScope": "category",
       "variant": {
-        "vid": "2611280505151603600",
-        "name": "1.85 Inch Smart Watch With Bluetooth Calling - Heart Rate Blood Oxygen Monitor Multi-Dial Flashlight Fitness Tracker Black Double Strap",
-        "weightG": 315,
-        "priceUsd": 24.83,
+        "vid": "2084214556804894721",
+        "name": "Black",
+        "weightG": 700,
+        "priceUsd": 29.99,
         "auPlug": false,
         "variantCount": 2
       },
       "freight": {
         "AU": {
           "cheapest": {
-            "name": "CJPacket FJTY Eub Special Line",
-            "usd": 9.85,
+            "name": "CJPacket Fast Line",
+            "usd": 15.7,
             "days": [
-              15,
-              25
+              6,
+              10
             ]
           },
           "fastest": {
-            "name": "CJPacket Sensitive",
-            "usd": 12.46,
+            "name": "DHL Official",
+            "usd": 42.02,
             "days": [
               4,
-              9
+              6
             ]
           },
-          "lines": 10
+          "lines": 11
         },
         "US": {
           "cheapest": {
             "name": "CJPacket Sensitive",
-            "usd": 10.03,
+            "usd": 16.83,
             "days": [
               4,
               9
@@ -1603,94 +1425,144 @@
           },
           "fastest": {
             "name": "YunExpress Sensitive",
-            "usd": 10.64,
+            "usd": 18.29,
             "days": [
               4,
               7
             ]
           },
-          "lines": 18
+          "lines": 20
         },
         "GB": {
           "cheapest": {
             "name": "CJPacket Special line",
-            "usd": 7.01,
+            "usd": 11.94,
             "days": [
               5,
               9
             ]
           },
           "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 8.07,
+            "name": "DHL Official",
+            "usd": 63.63,
             "days": [
-              4,
-              8
+              3,
+              7
             ]
           },
-          "lines": 14
+          "lines": 15
         }
       },
       "money": {
-        "costAud": 37.24,
-        "freightAud": 14.77,
-        "landedAud": 52.01,
-        "retailAud": 111.95,
-        "marginPct": 0.4541116123269317,
-        "netAud": 46.22,
-        "at2x": 0.41982939494997623,
-        "at3x": 0.6014800573431028,
-        "sectionMedianAud": 587
+        "costAud": 44.97,
+        "freightAud": 23.54,
+        "landedAud": 68.51,
+        "retailAud": 146.95,
+        "marginPct": 0.45302004083021413,
+        "netAud": 60.52,
+        "at2x": 0.4194156940920622,
+        "at3x": 0.6005787569798494,
+        "sectionMedianAud": 1182.5
       },
-      "flags": [
-        "radio"
-      ],
-      "match": 1,
-      "score": 0.386,
-      "why": "Fitness bands 0% on Wikipedia; A$46.22 profit a sale at A$111.95; 2 dropshippers list it.",
+      "flags": [],
+      "match": 0.6,
+      "score": 0.462,
+      "why": "Battery projectors -17% on Wikipedia and Hacker News; A$60.52 profit a sale at A$146.95; 35 dropshippers list it.",
       "firstSeen": "2026-11-29",
       "thin": false
     },
     {
-      "pid": "2087732671816167426",
+      "pid": "2604180131321638500",
       "termId": "battery-projector",
       "section": "Home cinema",
-      "name": "Smart Portable  Theater Projector With Trapezoidal Image Correction,  Wifi 6 Support, Android 12 And Multiple Ports, Mini Size For Phone And Laptop",
-      "image": "https://cf.cjdropshipping.com/dc3f3412-9a0a-4f1d-a32f-82e7a61b3765.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2087732671816167426.html",
-      "listedNum": 78,
+      "name": "Portable 4K High-Lumen PTZ Mini Projector",
+      "image": "https://cf.cjdropshipping.com/quick/product/294f2cf0-9c30-46f5-bd2e-88f2328f6ad8.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2604180131321638500.html",
+      "listedNum": 27,
       "cjScope": "category",
       "variant": {
-        "vid": "2087732671941996546",
-        "name": "Projector",
-        "weightG": 820,
-        "priceUsd": 49.99,
-        "auPlug": false,
-        "variantCount": 1
+        "vid": "2604180131331630600",
+        "name": "Portable 4K High-Lumen PTZ Mini Projector Black AU",
+        "weightG": 1260,
+        "priceUsd": 44.78,
+        "auPlug": true,
+        "variantCount": 8
       },
       "freight": {
-        "AU": null,
-        "US": null,
-        "GB": null
+        "AU": {
+          "cheapest": {
+            "name": "CJPacket Fast Line",
+            "usd": 22.57,
+            "days": [
+              6,
+              10
+            ]
+          },
+          "fastest": {
+            "name": "DHL Official",
+            "usd": 52.06,
+            "days": [
+              4,
+              6
+            ]
+          },
+          "lines": 11
+        },
+        "US": {
+          "cheapest": {
+            "name": "CJPacket Sensitive",
+            "usd": 25.79,
+            "days": [
+              4,
+              9
+            ]
+          },
+          "fastest": {
+            "name": "YunExpress Sensitive",
+            "usd": 28.03,
+            "days": [
+              4,
+              7
+            ]
+          },
+          "lines": 20
+        },
+        "GB": {
+          "cheapest": {
+            "name": "CJPacket Special line",
+            "usd": 19.11,
+            "days": [
+              5,
+              9
+            ]
+          },
+          "fastest": {
+            "name": "DHL Official",
+            "usd": 78.1,
+            "days": [
+              3,
+              7
+            ]
+          },
+          "lines": 15
+        }
       },
       "money": {
-        "costAud": 74.97,
-        "freightAud": 0,
-        "landedAud": 74.97,
-        "retailAud": 159.95,
-        "marginPct": 0.4504569865582994,
-        "netAud": 65.5,
-        "at2x": 0.4159359453151049,
-        "at3x": 0.6000315403422982,
+        "costAud": 67.15,
+        "freightAud": 33.85,
+        "landedAud": 101,
+        "retailAud": 215.95,
+        "marginPct": 0.4521009261403102,
+        "netAud": 88.76,
+        "at2x": 0.4190485094850947,
+        "at3x": 0.6014936502714262,
         "sectionMedianAud": 1182.5
       },
-      "flags": [
-        "radio"
-      ],
+      "flags": [],
       "match": 0.6,
-      "score": 0.381,
-      "why": "Battery projectors +241% on Wikipedia and Hacker News; A$65.50 profit a sale at A$159.95; 78 dropshippers list it.",
-      "firstSeen": "2026-11-25",
+      "score": 0.458,
+      "why": "Battery projectors -17% on Wikipedia and Hacker News; A$88.76 profit a sale at A$215.95; 27 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": false
     },
     {
@@ -1784,103 +1656,9 @@
         "radio"
       ],
       "match": 0.6,
-      "score": 0.371,
-      "why": "AI wearables +86% on Wikipedia and Hacker News; A$34.52 profit a sale at A$83.95; 0 dropshippers list it.",
+      "score": 0.4,
+      "why": "AI wearables +109% on Wikipedia and Hacker News; A$34.52 profit a sale at A$83.95; 0 dropshippers list it.",
       "firstSeen": "2026-11-13",
-      "thin": false
-    },
-    {
-      "pid": "094DC89C-2D2F-4726-868E-4F388BB7CF0E",
-      "termId": "finder-tag",
-      "section": "Accessories",
-      "name": "MINI GPS multi-function locator road search treasure outdoor climbing GPS tracker mini handheld GPS positioning",
-      "image": "https://cf.cjdropshipping.com/20190509/47368069987.png",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-094DC89C-2D2F-4726-868E-4F388BB7CF0E.html",
-      "listedNum": 1192,
-      "cjScope": "category",
-      "variant": {
-        "vid": "1A5E8AD7-6B62-4440-BB42-671321C4826E",
-        "name": "MINI GPS multi-function locator road search treasure outdoor climbing GPS tracker mini handheld GPS positioning Green",
-        "weightG": 130,
-        "priceUsd": 18.11,
-        "auPlug": false,
-        "variantCount": 1
-      },
-      "freight": {
-        "AU": {
-          "cheapest": {
-            "name": "CJPacket FJTY Eub Special Line",
-            "usd": 6.79,
-            "days": [
-              15,
-              25
-            ]
-          },
-          "fastest": {
-            "name": "CJPacket Sensitive",
-            "usd": 10.68,
-            "days": [
-              4,
-              9
-            ]
-          },
-          "lines": 10
-        },
-        "US": {
-          "cheapest": {
-            "name": "CJPacket Super Pure Electricity",
-            "usd": 6.49,
-            "days": [
-              5,
-              11
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 7.17,
-            "days": [
-              4,
-              7
-            ]
-          },
-          "lines": 20
-        },
-        "GB": {
-          "cheapest": {
-            "name": "CJPacket Special line",
-            "usd": 4.52,
-            "days": [
-              5,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 5.18,
-            "days": [
-              4,
-              8
-            ]
-          },
-          "lines": 14
-        }
-      },
-      "money": {
-        "costAud": 27.16,
-        "freightAud": 10.18,
-        "landedAud": 37.34,
-        "retailAud": 79.95,
-        "marginPct": 0.45022632895559717,
-        "netAud": 32.72,
-        "at2x": 0.41567838559039355,
-        "at3x": 0.6015307215582114,
-        "sectionMedianAud": 26.38
-      },
-      "flags": [],
-      "match": 0.6,
-      "score": 0.351,
-      "why": "Finder tags -28% on Wikipedia and Hacker News; A$32.72 profit a sale at A$79.95; 1,192 dropshippers list it.",
-      "firstSeen": "2026-11-20",
       "thin": false
     },
     {
@@ -1972,9 +1750,105 @@
       },
       "flags": [],
       "match": 0.6,
-      "score": 0.295,
-      "why": "360 cameras +31% on Wikipedia; A$31.45 profit a sale at A$75.95; 4 dropshippers list it.",
+      "score": 0.378,
+      "why": "360 cameras +87% on Wikipedia and Hacker News; A$31.45 profit a sale at A$75.95; 4 dropshippers list it.",
       "firstSeen": "2026-11-27",
+      "thin": false
+    },
+    {
+      "pid": "2611290820041604800",
+      "termId": "robot-vacuum",
+      "section": "Smart home",
+      "name": "Household Fully Automatic 3-in-1 Sweeping Vacuuming, And Mopping Robot Vacuum Cleaner",
+      "image": "https://cf.cjdropshipping.com/quick/product/78fbc1ad-9cf7-4536-8c24-72d460ea0c59.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2611290820041604800.html",
+      "listedNum": 0,
+      "cjScope": "keyword",
+      "variant": {
+        "vid": "2611290820041605600",
+        "name": "Household Fully Automatic 3-in-1 Sweeping Vacuuming, And Mopping Robot Vacuum Cleaner Black EU",
+        "weightG": 6600,
+        "priceUsd": 241.41,
+        "auPlug": false,
+        "variantCount": 1
+      },
+      "freight": {
+        "AU": {
+          "cheapest": {
+            "name": "CJPacket Fast Line",
+            "usd": 84.52,
+            "days": [
+              6,
+              10
+            ]
+          },
+          "fastest": {
+            "name": "CJPacket Sensitive",
+            "usd": 101.27,
+            "days": [
+              4,
+              9
+            ]
+          },
+          "lines": 4
+        },
+        "US": {
+          "cheapest": {
+            "name": "CJPacket Sea",
+            "usd": 82.98,
+            "days": [
+              25,
+              30
+            ]
+          },
+          "fastest": {
+            "name": "YunExpress Sensitive",
+            "usd": 149.59,
+            "days": [
+              4,
+              7
+            ]
+          },
+          "lines": 6
+        },
+        "GB": {
+          "cheapest": {
+            "name": "CJPacket Special line",
+            "usd": 97.62,
+            "days": [
+              5,
+              9
+            ]
+          },
+          "fastest": {
+            "name": "YunExpress Sensitive",
+            "usd": 129.62,
+            "days": [
+              4,
+              8
+            ]
+          },
+          "lines": 8
+        }
+      },
+      "money": {
+        "costAud": 362.02,
+        "freightAud": 126.75,
+        "landedAud": 488.77,
+        "retailAud": 1038.95,
+        "marginPct": 0.4502916357861303,
+        "netAud": 425.3,
+        "at2x": 0.4179931438212587,
+        "at3x": 0.6013683458877261,
+        "sectionMedianAud": 269.5
+      },
+      "flags": [
+        "heavy"
+      ],
+      "match": 1,
+      "score": 0.317,
+      "why": "Robot vacuums +13% on Wikipedia and Hacker News; A$425.30 profit a sale at A$1038.95; 0 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": false
     },
     {
@@ -2068,187 +1942,148 @@
         "heavy"
       ],
       "match": 0.6,
-      "score": 0.282,
-      "why": "Robot vacuums +9% on Wikipedia and Hacker News; A$1578.02 profit a sale at A$3856.95; 1 dropshippers list it.",
+      "score": 0.287,
+      "why": "Robot vacuums +13% on Wikipedia and Hacker News; A$1578.02 profit a sale at A$3856.95; 1 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": false
     },
     {
-      "pid": "2611250944331638300",
-      "termId": "robot-vacuum",
-      "section": "Smart home",
-      "name": "Laser-mapping Mobile App-controlled Automatic Home Vacuum Robot",
-      "image": "https://cf.cjdropshipping.com/quick/product/e95105b0-a229-430f-a9da-d89cdedbfacb.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2611250944331638300.html",
-      "listedNum": 0,
+      "pid": "2087732671816167426",
+      "termId": "laser-projector",
+      "section": "Home cinema",
+      "name": "Smart Portable  Theater Projector With Trapezoidal Image Correction,  Wifi 6 Support, Android 12 And Multiple Ports, Mini Size For Phone And Laptop",
+      "image": "https://cf.cjdropshipping.com/dc3f3412-9a0a-4f1d-a32f-82e7a61b3765.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2087732671816167426.html",
+      "listedNum": 79,
+      "cjScope": "category",
+      "variant": {
+        "vid": "2087732671941996546",
+        "name": "Projector",
+        "weightG": 820,
+        "priceUsd": 49.99,
+        "auPlug": false,
+        "variantCount": 1
+      },
+      "freight": {
+        "AU": null,
+        "US": null,
+        "GB": null
+      },
+      "money": {
+        "costAud": 74.97,
+        "freightAud": 0,
+        "landedAud": 74.97,
+        "retailAud": 159.95,
+        "marginPct": 0.4504569865582994,
+        "netAud": 65.5,
+        "at2x": 0.4159359453151049,
+        "at3x": 0.6000315403422982,
+        "sectionMedianAud": 1182.5
+      },
+      "flags": [
+        "radio"
+      ],
+      "match": 0.6,
+      "score": 0.079,
+      "why": "Laser projectors +4% on Wikipedia and Hacker News; A$65.50 profit a sale at A$159.95; 79 dropshippers list it.",
+      "firstSeen": "2026-11-25",
+      "thin": false
+    },
+    {
+      "pid": "2611250632591606100",
+      "termId": "magnetic-charging",
+      "section": "Power",
+      "name": "3-in-1 Wireless Charger With Alarm Clock And Thermometer - 15W Fast Charging Station For Multiple Devices Desktop Organizer",
+      "image": "https://cf.cjdropshipping.com/quick/product/73f8a280-ac21-4e99-83e0-6ca1e273c30e.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2611250632591606100.html",
+      "listedNum": 1,
       "cjScope": "keyword",
       "variant": {
-        "vid": "2611250944331639200",
-        "name": "Laser-mapping Mobile App-controlled Automatic Home Vacuum Robot Black US",
-        "weightG": 5050,
-        "priceUsd": 136.72,
+        "vid": "2611250632591607000",
+        "name": "3-in-1 Wireless Charger With Alarm Clock And Thermometer - 15W Fast Charging Station For Multiple Devices Desktop Organizer Black USB",
+        "weightG": 370,
+        "priceUsd": 6.77,
         "auPlug": false,
         "variantCount": 2
       },
       "freight": {
         "AU": {
           "cheapest": {
-            "name": "CJPacket Fast Line",
-            "usd": 88.15,
+            "name": "CJPacket FJTY Eub Special Line",
+            "usd": 10.76,
             "days": [
-              6,
-              10
+              15,
+              25
             ]
           },
           "fastest": {
-            "name": "DHL Official",
-            "usd": 247.01,
+            "name": "CJPacket Sensitive",
+            "usd": 12.99,
             "days": [
               4,
-              6
+              9
             ]
           },
-          "lines": 5
+          "lines": 10
         },
         "US": {
           "cheapest": {
-            "name": "CJPacket Sea",
-            "usd": 82.98,
+            "name": "CJPacket Sensitive",
+            "usd": 11.14,
             "days": [
-              25,
-              30
+              4,
+              9
             ]
           },
           "fastest": {
             "name": "YunExpress Sensitive",
-            "usd": 156.99,
+            "usd": 11.8,
             "days": [
               4,
               7
             ]
           },
-          "lines": 7
+          "lines": 20
         },
         "GB": {
           "cheapest": {
-            "name": "CJPacket Sensitive Oversize Line",
-            "usd": 96.82,
+            "name": "CJPacket Special line",
+            "usd": 7.71,
             "days": [
-              8,
-              16
+              5,
+              9
             ]
           },
           "fastest": {
-            "name": "DHL Official",
-            "usd": 385.46,
+            "name": "YunExpress Sensitive",
+            "usd": 8.9,
             "days": [
-              3,
-              7
+              4,
+              8
             ]
           },
-          "lines": 9
+          "lines": 14
         }
       },
       "money": {
-        "costAud": 205.03,
-        "freightAud": 132.19,
-        "landedAud": 337.22,
-        "retailAud": 716.95,
-        "marginPct": 0.4502507775995536,
-        "netAud": 293.46,
-        "at2x": 0.41802666123416543,
-        "at3x": 0.6012123079203516,
-        "sectionMedianAud": 269.5
+        "costAud": 10.15,
+        "freightAud": 16.14,
+        "landedAud": 26.29,
+        "retailAud": 56.95,
+        "marginPct": 0.4545091308165058,
+        "netAud": 23.53,
+        "at2x": 0.41571095372993394,
+        "at3x": 0.5976250158328055,
+        "sectionMedianAud": 119.96
       },
       "flags": [
-        "heavy"
+        "mains",
+        "radio"
       ],
       "match": 0.6,
-      "score": 0.271,
-      "why": "Robot vacuums +9% on Wikipedia and Hacker News; A$293.46 profit a sale at A$716.95; 0 dropshippers list it.",
-      "firstSeen": "2026-11-26",
-      "thin": false
-    },
-    {
-      "pid": "2045397744410615809",
-      "termId": "battery-projector",
-      "section": "Home cinema",
-      "name": "Portable Wired Mobile Phone Projector With Extendable Stand, LED Mini Home Video Device, 1080p HD Screen, USB SD AV HD",
-      "image": "https://cf.cjdropshipping.com/db21cc36-21a3-40a7-b4fe-53a1ccb0a734.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2045397744410615809.html",
-      "listedNum": 80,
-      "cjScope": "category",
-      "variant": {
-        "vid": "2045397744586776577",
-        "name": "1pcs",
-        "weightG": 309,
-        "priceUsd": 21.1,
-        "auPlug": false,
-        "variantCount": 1
-      },
-      "freight": {
-        "AU": null,
-        "US": null,
-        "GB": null
-      },
-      "money": {
-        "costAud": 31.64,
-        "freightAud": 0,
-        "landedAud": 31.64,
-        "retailAud": 67.95,
-        "marginPct": 0.45104334069168506,
-        "netAud": 27.86,
-        "at2x": 0.41870203283815477,
-        "at3x": 0.5980736703528172,
-        "sectionMedianAud": 1182.5
-      },
-      "flags": [],
-      "match": 0.6,
-      "score": 0.193,
-      "why": "Battery projectors +241% on Wikipedia and Hacker News; A$27.86 profit a sale at A$67.95; 80 dropshippers list it.",
-      "firstSeen": "2026-11-25",
-      "thin": false
-    },
-    {
-      "pid": "2069714608557056002",
-      "termId": "battery-projector",
-      "section": "Home cinema",
-      "name": "Projector HD For Home Theater Office 360 Degree Rotatable PTZ Portable Mini HY320 AU Plug 110‑220V Black",
-      "image": "https://cf.cjdropshipping.com/17822592/36e6153e-a182-469e-9a1f-22baadee5c02.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2069714608557056002.html",
-      "listedNum": 41,
-      "cjScope": "category",
-      "variant": {
-        "vid": "2069714608703856641",
-        "name": "Default",
-        "weightG": 1041,
-        "priceUsd": 52.74,
-        "auPlug": false,
-        "variantCount": 1
-      },
-      "freight": {
-        "AU": null,
-        "US": null,
-        "GB": null
-      },
-      "money": {
-        "costAud": 79.09,
-        "freightAud": 0,
-        "landedAud": 79.09,
-        "retailAud": 168.95,
-        "marginPct": 0.45120742823320503,
-        "netAud": 69.3,
-        "at2x": 0.41868823529411753,
-        "at3x": 0.6010943265391888,
-        "sectionMedianAud": 1182.5
-      },
-      "flags": [
-        "mains"
-      ],
-      "match": 0.6,
-      "score": 0.121,
-      "why": "Battery projectors +241% on Wikipedia and Hacker News; A$69.30 profit a sale at A$168.95; 41 dropshippers list it.",
-      "firstSeen": "2026-11-26",
+      "score": -0.043,
+      "why": "Magnetic charging -5% on Wikipedia; A$23.53 profit a sale at A$56.95; 1 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": false
     },
     {
@@ -2288,8 +2123,8 @@
         "heavy"
       ],
       "match": 1,
-      "score": -0.098,
-      "why": "E-scooters +2% on Wikipedia; A$743.13 profit a sale at A$1815.95; 0 dropshippers list it.",
+      "score": -0.089,
+      "why": "E-scooters +12% on Wikipedia; A$743.13 profit a sale at A$1815.95; 0 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": false
     },
@@ -2330,25 +2165,25 @@
         "heavy"
       ],
       "match": 1,
-      "score": -0.098,
-      "why": "E-scooters +2% on Wikipedia; A$547.85 profit a sale at A$1338.95; 0 dropshippers list it.",
+      "score": -0.089,
+      "why": "E-scooters +12% on Wikipedia; A$547.85 profit a sale at A$1338.95; 0 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": false
     },
     {
-      "pid": "2125425249865609217",
+      "pid": "2125487200736370689",
       "termId": "e-scooter",
       "section": "Mobility",
-      "name": "Foldable Off Road Electric Scooter 800W Rear Motor 48V 13Ah Battery 10 Inch Tire",
-      "image": "https://cf.cjdropshipping.com/ce440a47-5462-49e6-adb4-22b1674494a4.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2125425249865609217.html",
+      "name": "Foldable Electric Scooter 800W Motor 48V 18Ah Battery 80Km Range Dual Suspension",
+      "image": "https://cf.cjdropshipping.com/b290e719-5490-46a5-8865-c666edac604c.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2125487200736370689.html",
       "listedNum": 0,
       "cjScope": "keyword",
       "variant": {
-        "vid": "2125425250318594049",
+        "vid": "2125487201155801090",
         "name": "Black",
         "weightG": 27000,
-        "priceUsd": 412.78,
+        "priceUsd": 660,
         "auPlug": false,
         "variantCount": 1
       },
@@ -2358,14 +2193,14 @@
         "GB": null
       },
       "money": {
-        "costAud": 619,
+        "costAud": 989.74,
         "freightAud": 0,
-        "landedAud": 619,
-        "retailAud": 1314.95,
-        "marginPct": 0.45003467432221755,
-        "netAud": 537.98,
-        "at2x": 0.41825537350175546,
-        "at3x": 0.6014432008396351,
+        "landedAud": 989.74,
+        "retailAud": 2102.95,
+        "marginPct": 0.4502350959366603,
+        "netAud": 860.75,
+        "at2x": 0.41806388797696903,
+        "at3x": 0.6014123453256788,
         "sectionMedianAud": 1362
       },
       "flags": [
@@ -2373,27 +2208,27 @@
         "heavy"
       ],
       "match": 1,
-      "score": -0.098,
-      "why": "E-scooters +2% on Wikipedia; A$537.98 profit a sale at A$1314.95; 0 dropshippers list it.",
-      "firstSeen": "2026-11-28",
+      "score": -0.089,
+      "why": "E-scooters +12% on Wikipedia; A$860.75 profit a sale at A$2102.95; 0 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": false
     },
     {
-      "pid": "2124842402489405441",
-      "termId": "fitness-band",
-      "section": "Wearables",
-      "name": "Smart Watch For Men Women, HD Touch Screen Smartwatch With Bluetooth Call, 7mm Ultra-Thin, 160mAh Magnetic Charging Fitness Tracker, Heart Rate Monitor, Multi-Sport Modes",
-      "image": "https://cf.cjdropshipping.com/5aacce4e-bda1-4234-853a-d433c169065e.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-2124842402489405441.html",
-      "listedNum": 1,
-      "cjScope": "keyword",
+      "pid": "2045397744410615809",
+      "termId": "laser-projector",
+      "section": "Home cinema",
+      "name": "Portable Wired Mobile Phone Projector With Extendable Stand, LED Mini Home Video Device, 1080p HD Screen, USB SD AV HD",
+      "image": "https://cf.cjdropshipping.com/db21cc36-21a3-40a7-b4fe-53a1ccb0a734.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2045397744410615809.html",
+      "listedNum": 80,
+      "cjScope": "category",
       "variant": {
-        "vid": "2124842402703314946",
-        "name": "Black",
-        "weightG": 150,
-        "priceUsd": 21.2,
+        "vid": "2045397744586776577",
+        "name": "1pcs",
+        "weightG": 309,
+        "priceUsd": 21.1,
         "auPlug": false,
-        "variantCount": 2
+        "variantCount": 1
       },
       "freight": {
         "AU": null,
@@ -2401,28 +2236,68 @@
         "GB": null
       },
       "money": {
-        "costAud": 31.79,
+        "costAud": 31.64,
         "freightAud": 0,
-        "landedAud": 31.79,
-        "retailAud": 68.95,
-        "marginPct": 0.4561493110949963,
-        "netAud": 28.59,
-        "at2x": 0.4161218921032056,
-        "at3x": 0.6002104742053153,
-        "sectionMedianAud": 587
+        "landedAud": 31.64,
+        "retailAud": 67.95,
+        "marginPct": 0.45104334069168506,
+        "netAud": 27.86,
+        "at2x": 0.41870203283815477,
+        "at3x": 0.5980736703528172,
+        "sectionMedianAud": 1182.5
+      },
+      "flags": [],
+      "match": 0.6,
+      "score": -0.109,
+      "why": "Laser projectors +4% on Wikipedia and Hacker News; A$27.86 profit a sale at A$67.95; 80 dropshippers list it.",
+      "firstSeen": "2026-11-25",
+      "thin": false
+    },
+    {
+      "pid": "2069714608557056002",
+      "termId": "laser-projector",
+      "section": "Home cinema",
+      "name": "Projector HD For Home Theater Office 360 Degree Rotatable PTZ Portable Mini HY320 AU Plug 110‑220V Black",
+      "image": "https://cf.cjdropshipping.com/17822592/36e6153e-a182-469e-9a1f-22baadee5c02.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2069714608557056002.html",
+      "listedNum": 41,
+      "cjScope": "category",
+      "variant": {
+        "vid": "2069714608703856641",
+        "name": "Default",
+        "weightG": 1041,
+        "priceUsd": 52.74,
+        "auPlug": false,
+        "variantCount": 1
+      },
+      "freight": {
+        "AU": null,
+        "US": null,
+        "GB": null
+      },
+      "money": {
+        "costAud": 79.09,
+        "freightAud": 0,
+        "landedAud": 79.09,
+        "retailAud": 168.95,
+        "marginPct": 0.45120742823320503,
+        "netAud": 69.3,
+        "at2x": 0.41868823529411753,
+        "at3x": 0.6010943265391888,
+        "sectionMedianAud": 1182.5
       },
       "flags": [
-        "radio"
+        "mains"
       ],
-      "match": 1,
-      "score": -0.123,
-      "why": "Fitness bands 0% on Wikipedia; A$28.59 profit a sale at A$68.95; 1 dropshippers list it.",
-      "firstSeen": "2026-11-29",
+      "match": 0.6,
+      "score": -0.181,
+      "why": "Laser projectors +4% on Wikipedia and Hacker News; A$69.30 profit a sale at A$168.95; 41 dropshippers list it.",
+      "firstSeen": "2026-11-26",
       "thin": false
     },
     {
       "pid": "2078066053532114946",
-      "termId": "laser-projector",
+      "termId": "battery-projector",
       "section": "Home cinema",
       "name": "5G WiFi Bluetooth Projector 180 Degree Rotation FHD 1080P 1G RAM 8G ROM Portable Movie Projector For Android 11.0 100‑240V US Plug",
       "image": "https://cf.cjdropshipping.com/17842464/0b0adccc-19a8-4175-95d4-b460ac387b75.jpg",
@@ -2459,8 +2334,52 @@
       ],
       "match": 0.6,
       "score": -0.187,
-      "why": "Laser projectors -11% on Wikipedia and Hacker News; A$66.53 profit a sale at A$161.95; 37 dropshippers list it.",
+      "why": "Battery projectors -17% on Wikipedia and Hacker News; A$66.53 profit a sale at A$161.95; 37 dropshippers list it.",
       "firstSeen": "2026-11-29",
+      "thin": false
+    },
+    {
+      "pid": "2122539754064224257",
+      "termId": "magnetic-charging",
+      "section": "Power",
+      "name": "Magnetic Wireless Power 22.5W Fast Charger Bank For Phone 17 16 15 14",
+      "image": "https://cf.cjdropshipping.com/0427912b-a389-4180-a159-c3c2d2838609.jpeg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2122539754064224257.html",
+      "listedNum": 3,
+      "cjScope": "keyword",
+      "variant": {
+        "vid": "2122539754244579330",
+        "name": "White",
+        "weightG": 157,
+        "priceUsd": 14.99,
+        "auPlug": false,
+        "variantCount": 1
+      },
+      "freight": {
+        "AU": null,
+        "US": null,
+        "GB": null
+      },
+      "money": {
+        "costAud": 22.48,
+        "freightAud": 0,
+        "landedAud": 22.48,
+        "retailAud": 48.95,
+        "marginPct": 0.4561898876404495,
+        "netAud": 20.3,
+        "at2x": 0.42276811751904236,
+        "at3x": 0.5993288447387786,
+        "sectionMedianAud": 119.96
+      },
+      "flags": [
+        "battery",
+        "mains",
+        "radio"
+      ],
+      "match": 0.6,
+      "score": -0.452,
+      "why": "Magnetic charging -5% on Wikipedia; A$20.30 profit a sale at A$48.95; 3 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": false
     },
     {
@@ -2470,7 +2389,7 @@
       "name": "USB-C Auto Full-Charge Separator Smart Auto-Disconnect Charger Stopper 140W Overcharge Protection For Phone Android Safe Night Charging",
       "image": "https://cf.cjdropshipping.com/e02aca8c-0f66-45bf-8912-4d84bc98bde4.jpg",
       "cjUrl": "https://www.cjdropshipping.com/product/-p-2099457299450036225.html",
-      "listedNum": 37,
+      "listedNum": 38,
       "cjScope": "category",
       "variant": {
         "vid": "2099457299668140034",
@@ -2554,105 +2473,9 @@
         "mains"
       ],
       "match": 0.6,
-      "score": 0.332,
-      "why": "GaN chargers +358% on Wikipedia and Hacker News; A$14.87 profit a sale at A$35.95; 37 dropshippers list it.",
+      "score": 0.062,
+      "why": "GaN chargers +88% on Wikipedia and Hacker News; A$14.87 profit a sale at A$35.95; 38 dropshippers list it.",
       "firstSeen": "2026-11-28",
-      "thin": true
-    },
-    {
-      "pid": "1881911431198568450",
-      "termId": "finder-tag",
-      "section": "Accessories",
-      "name": "Bluetooth GPS Tracker For Air Tag Replacement Via  Find My To Locate Bag Bottle Card Wallet Bike Keys Finder MFI Smart ITag",
-      "image": "https://cf.cjdropshipping.com/33d60a46-b776-4d4f-8ddb-1c31d1a6b01c.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-1881911431198568450.html",
-      "listedNum": 200,
-      "cjScope": "category",
-      "variant": {
-        "vid": "1881911431244705794",
-        "name": "Black",
-        "weightG": 16,
-        "priceUsd": 4.07,
-        "auPlug": false,
-        "variantCount": 2
-      },
-      "freight": {
-        "AU": {
-          "cheapest": {
-            "name": "CJPacket FJTY Eub Special Line",
-            "usd": 4.92,
-            "days": [
-              15,
-              25
-            ]
-          },
-          "fastest": {
-            "name": "DHL Official",
-            "usd": 33.54,
-            "days": [
-              4,
-              6
-            ]
-          },
-          "lines": 11
-        },
-        "US": {
-          "cheapest": {
-            "name": "CJPacket Pure Electricity",
-            "usd": 5.09,
-            "days": [
-              7,
-              14
-            ]
-          },
-          "fastest": {
-            "name": "YunExpress Sensitive",
-            "usd": 5.95,
-            "days": [
-              4,
-              7
-            ]
-          },
-          "lines": 20
-        },
-        "GB": {
-          "cheapest": {
-            "name": "CJPacket Special line",
-            "usd": 3.17,
-            "days": [
-              5,
-              9
-            ]
-          },
-          "fastest": {
-            "name": "DHL Official",
-            "usd": 49.17,
-            "days": [
-              3,
-              7
-            ]
-          },
-          "lines": 15
-        }
-      },
-      "money": {
-        "costAud": 6.1,
-        "freightAud": 7.38,
-        "landedAud": 13.48,
-        "retailAud": 29.95,
-        "marginPct": 0.46198981636060094,
-        "netAud": 12.58,
-        "at2x": 0.4257744186046511,
-        "at3x": 0.5979412698412698,
-        "sectionMedianAud": 26.38
-      },
-      "flags": [
-        "radio"
-      ],
-      "match": 0.6,
-      "score": 0.21,
-      "why": "Finder tags -28% on Wikipedia and Hacker News; A$12.58 profit a sale at A$29.95; 200 dropshippers list it.",
-      "firstSeen": "2026-11-20",
       "thin": true
     },
     {
@@ -2744,8 +2567,8 @@
       },
       "flags": [],
       "match": 0.6,
-      "score": 0.034,
-      "why": "Robot vacuums +9% on Wikipedia and Hacker News; A$19.31 profit a sale at A$46.95; 0 dropshippers list it.",
+      "score": 0.039,
+      "why": "Robot vacuums +13% on Wikipedia and Hacker News; A$19.31 profit a sale at A$46.95; 0 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": true
     },
@@ -2786,8 +2609,8 @@
         "mains"
       ],
       "match": 0.6,
-      "score": -0.088,
-      "why": "GaN chargers +358% on Wikipedia and Hacker News; A$13.30 profit a sale at A$31.95; 17 dropshippers list it.",
+      "score": -0.358,
+      "why": "GaN chargers +88% on Wikipedia and Hacker News; A$13.30 profit a sale at A$31.95; 17 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": true
     },
@@ -2828,25 +2651,25 @@
         "mains"
       ],
       "match": 0.6,
-      "score": -0.097,
-      "why": "GaN chargers +358% on Wikipedia and Hacker News; A$12.71 profit a sale at A$29.95; 11 dropshippers list it.",
+      "score": -0.368,
+      "why": "GaN chargers +88% on Wikipedia and Hacker News; A$12.71 profit a sale at A$29.95; 11 dropshippers list it.",
       "firstSeen": "2026-11-28",
       "thin": true
     },
     {
-      "pid": "1985537742161874946",
-      "termId": "finder-tag",
-      "section": "Accessories",
-      "name": "Anti-Theft Hidden GPS Tracker With Remote Control Real-Time Vehicle Tracker For Car, Truck, Motorcycle & Luggage, Subscription Required",
-      "image": "https://cf.cjdropshipping.com/c738996c-545e-4b84-aad7-09635fca4de8.jpg",
-      "cjUrl": "https://www.cjdropshipping.com/product/-p-1985537742161874946.html",
-      "listedNum": 169,
-      "cjScope": "category",
+      "pid": "2124836472385277954",
+      "termId": "magnetic-charging",
+      "section": "Power",
+      "name": "Magnetic Wireless Charger 15W Fast Mag-Safe Charging Pad For IPhone , AirPods",
+      "image": "https://cf.cjdropshipping.com/5c3dc67c-cbc2-4e40-81c8-ff23ad9e2d74.jpg",
+      "cjUrl": "https://www.cjdropshipping.com/product/-p-2124836472385277954.html",
+      "listedNum": 5,
+      "cjScope": "keyword",
       "variant": {
-        "vid": "1985537742447087617",
+        "vid": "2124836473383522306",
         "name": "Black",
-        "weightG": 240,
-        "priceUsd": 7.99,
+        "weightG": 200,
+        "priceUsd": 14.7,
         "auPlug": false,
         "variantCount": 1
       },
@@ -2856,21 +2679,24 @@
         "GB": null
       },
       "money": {
-        "costAud": 11.98,
+        "costAud": 22.04,
         "freightAud": 0,
-        "landedAud": 11.98,
-        "retailAud": 26.95,
-        "marginPct": 0.4668755102040815,
-        "netAud": 11.44,
-        "at2x": 0.42669719438877746,
-        "at3x": 0.5923559109874826,
-        "sectionMedianAud": 26.38
+        "landedAud": 22.04,
+        "retailAud": 47.95,
+        "marginPct": 0.4556078206465068,
+        "netAud": 19.86,
+        "at2x": 0.4214036707452725,
+        "at3x": 0.6010499626587005,
+        "sectionMedianAud": 119.96
       },
-      "flags": [],
-      "match": 0.6,
-      "score": -0.199,
-      "why": "Finder tags -28% on Wikipedia and Hacker News; A$11.44 profit a sale at A$26.95; 169 dropshippers list it.",
-      "firstSeen": "2026-11-20",
+      "flags": [
+        "mains",
+        "radio"
+      ],
+      "match": 1,
+      "score": -0.408,
+      "why": "Magnetic charging -5% on Wikipedia; A$19.86 profit a sale at A$47.95; 5 dropshippers list it.",
+      "firstSeen": "2026-11-30",
       "thin": true
     }
   ],
@@ -2918,46 +2744,52 @@
       "reason": "no \"360\""
     },
     {
-      "pid": "2611241248051600600",
-      "termId": "battery-projector",
-      "name": "Art Projector For Sketching And Painting",
-      "reason": "no \"portable\""
+      "pid": "2603260623221622700",
+      "termId": "360-camera",
+      "name": "Waterproof HD Thumb Camera Portable Recorder Snapshot Pocket Camera Cycling Sports Camera",
+      "reason": "no \"360\""
     },
     {
-      "pid": "2611110634241620300",
-      "termId": "battery-projector",
-      "name": "HY320 4K Plastic Projector",
-      "reason": "no \"portable\""
+      "pid": "2611290617121607200",
+      "termId": "e-scooter",
+      "name": "New Electric Bian Stone Guasha And Massage Device",
+      "reason": "no \"scooter\""
     },
     {
-      "pid": "2111388966805491713",
-      "termId": "battery-projector",
-      "name": "4K 5G Projector Smart HD LED WiFi Bluetooth H DMI USB Android Office Home Theater",
-      "reason": "no \"portable\""
+      "pid": "2611290346581606500",
+      "termId": "e-scooter",
+      "name": "Rechargeable Multi-function Electric Nail Clipper",
+      "reason": "no \"scooter\""
     },
     {
-      "pid": "2610140726041604800",
-      "termId": "battery-projector",
-      "name": "M10PLUS Projector  Ultra Clear Home Projector",
-      "reason": "no \"portable\""
+      "pid": "2611281833351613400",
+      "termId": "e-scooter",
+      "name": "Pet Electric Silicone Dog Foot Washing Cup",
+      "reason": "no \"scooter\""
     },
     {
-      "pid": "2610111027381638600",
-      "termId": "battery-projector",
-      "name": "Dedicated 3D Projector For Smartphone Screen Mirroring",
-      "reason": "no \"portable\""
+      "pid": "2611280913571612900",
+      "termId": "e-scooter",
+      "name": "Pet Dog Electric Heated Cotton Jacket With Smart Constant-Temperature Heating",
+      "reason": "has \"jacket\""
     },
     {
-      "pid": "2108859798799499266",
-      "termId": "battery-projector",
-      "name": "5G 4K Projector Smart HD LED WiFi Bluetooth H DMI USB Android Office Home Theater",
-      "reason": "no \"portable\""
+      "pid": "2611280814551616200",
+      "termId": "e-scooter",
+      "name": "Remote-controlled Electric CrocodileToy",
+      "reason": "no \"scooter\""
     },
     {
-      "pid": "2610050811551628000",
-      "termId": "battery-projector",
-      "name": "Stylish And Personalized Home Indoor Projector",
-      "reason": "no \"portable\""
+      "pid": "2126579015520395266",
+      "termId": "e-scooter",
+      "name": "Electric Foot File Rechargeable Callus Hard Skin Remover Feet Pedicure 2 Speeds",
+      "reason": "no \"scooter\""
+    },
+    {
+      "pid": "2126604446122971137",
+      "termId": "e-scooter",
+      "name": "Rotating Electric Toothbrush, Smart Timer 4 Brush Heads 5 Modes USB Rechargeable",
+      "reason": "no \"scooter\""
     },
     {
       "pid": "2126298759873359873",
@@ -3002,84 +2834,6 @@
       "reason": "has \"car\""
     },
     {
-      "pid": "2611280913571612900",
-      "termId": "e-scooter",
-      "name": "Pet Dog Electric Heated Cotton Jacket With Smart Constant-Temperature Heating",
-      "reason": "has \"jacket\""
-    },
-    {
-      "pid": "2611280814551616200",
-      "termId": "e-scooter",
-      "name": "Remote-controlled Electric CrocodileToy",
-      "reason": "no \"scooter\""
-    },
-    {
-      "pid": "2126604446122971137",
-      "termId": "e-scooter",
-      "name": "Rotating Electric Toothbrush, Smart Timer 4 Brush Heads 5 Modes USB Rechargeable",
-      "reason": "no \"scooter\""
-    },
-    {
-      "pid": "2126580208418201601",
-      "termId": "e-scooter",
-      "name": "400W Electric Coffee Grinder Grinding Milling Bean Nut Spice Matte Blender Dry",
-      "reason": "no \"scooter\""
-    },
-    {
-      "pid": "2126579015520395266",
-      "termId": "e-scooter",
-      "name": "Electric Foot File Rechargeable Callus Hard Skin Remover Feet Pedicure 2 Speeds",
-      "reason": "no \"scooter\""
-    },
-    {
-      "pid": "2126585740533211137",
-      "termId": "e-scooter",
-      "name": "31X Electric Polisher Buffer Sander Car Polishing Machine 5 Inch  7 Inch Buffing Sponge Kit",
-      "reason": "no \"scooter\""
-    },
-    {
-      "pid": "2611280650081616500",
-      "termId": "fitness-band",
-      "name": "Rechargeable Body Scale For Fitness Use",
-      "reason": "no \"tracker\""
-    },
-    {
-      "pid": "2611280256351617300",
-      "termId": "fitness-band",
-      "name": "Women's V-Neck Yoga T-Shirt - Lightweight Breathable Short Sleeve Loose Fit Athletic Top for Summer Fitness and Casual Wear",
-      "reason": "has \"yoga\""
-    },
-    {
-      "pid": "2611271122051614000",
-      "termId": "fitness-band",
-      "name": "Bamboo Slub Long Sleeve Yoga Top - Women's Loose Fit Breathable Casual Workout Shirt For Fitness And Gym",
-      "reason": "has \"yoga\""
-    },
-    {
-      "pid": "2611271112001601700",
-      "termId": "fitness-band",
-      "name": "Women's Strappy Cutout Sports Bra - Comfortable Yoga Pilates Fitness Vest With Beautiful Back Design For Gym Workout",
-      "reason": "has \"yoga\""
-    },
-    {
-      "pid": "2611271106231632900",
-      "termId": "fitness-band",
-      "name": "Color Block Drawstring Long Sleeve Yoga Top - Women's Fixed Cup Sports Bra Quick Dry Running Fitness Shirt",
-      "reason": "has \"yoga\""
-    },
-    {
-      "pid": "2611271015301617300",
-      "termId": "fitness-band",
-      "name": "Full-zip Hooded Sweatshirt Windproof High-neck Fitness Yoga Jacket",
-      "reason": "has \"yoga\""
-    },
-    {
-      "pid": "2EFF9A62-F9CE-47D4-AC5B-08C093DF13CF",
-      "termId": "finder-tag",
-      "name": "Motorcycle electric vehicle positioning tracker Mini tracker",
-      "reason": "no \"bluetooth\""
-    },
-    {
       "pid": "2126577810167119873",
       "termId": "robot-vacuum",
       "name": "4 In 1 Stick Handheld Vacuum Cordless Vacuum Cleaner For Carpet Floor Pet Hair",
@@ -3104,16 +2858,28 @@
       "reason": "no \"robot\""
     },
     {
+      "pid": "2125149940813574146",
+      "termId": "robot-vacuum",
+      "name": "Dual Motor Electric Scooter 1 000W 52V 20Ah Battery 10 Inch Vacuum Road Tire",
+      "reason": "no \"robot\""
+    },
+    {
       "pid": "2125144016354979841",
       "termId": "robot-vacuum",
       "name": "10 Inch Vacuum Road Tire Electric Scooter 1 000W Motor 52V Battery 50Km Range",
       "reason": "no \"robot\""
     },
     {
-      "pid": "2125149940813574146",
+      "pid": "2611230929261604000",
       "termId": "robot-vacuum",
-      "name": "Dual Motor Electric Scooter 1 000W 52V 20Ah Battery 10 Inch Vacuum Road Tire",
-      "reason": "no \"robot\""
+      "name": "Mini LED Robot Companion Smart Desktop Decor With Illuminating Light Effects",
+      "reason": "no \"vacuum\""
+    },
+    {
+      "pid": "2611291248141601200",
+      "termId": "laser-projector",
+      "name": "New Bluetooth Speaker Aurora Starry Sky Projector Night Light",
+      "reason": "has \"sky projector\""
     },
     {
       "pid": "2096109879133913090",
@@ -3128,40 +2894,88 @@
       "reason": "has \"sky projector\""
     },
     {
-      "pid": "2611281025591605400",
-      "termId": "matter-hub",
-      "name": "Home Leg Massager With Airbag Compression Massage",
-      "reason": "no \"hub\""
+      "pid": "2611291248141601200",
+      "termId": "battery-projector",
+      "name": "New Bluetooth Speaker Aurora Starry Sky Projector Night Light",
+      "reason": "has \"sky projector\""
     },
     {
-      "pid": "2611280913571612900",
-      "termId": "matter-hub",
-      "name": "Pet Dog Electric Heated Cotton Jacket With Smart Constant-Temperature Heating",
-      "reason": "has \"jacket\""
+      "pid": "2611241248051600600",
+      "termId": "battery-projector",
+      "name": "Art Projector For Sketching And Painting",
+      "reason": "no \"portable\""
     },
     {
-      "pid": "2611280909251609100",
-      "termId": "matter-hub",
-      "name": "Smart Heated Cotton Dog Jacket With USB Charging Thermal Vest",
-      "reason": "has \"jacket\""
+      "pid": "2611110634241620300",
+      "termId": "battery-projector",
+      "name": "HY320 4K Plastic Projector",
+      "reason": "no \"portable\""
     },
     {
-      "pid": "2611280825201610500",
-      "termId": "matter-hub",
-      "name": "Portable Home Multifunctional Height Increasing Base Bracket",
-      "reason": "no \"hub\""
+      "pid": "2111388966805491713",
+      "termId": "battery-projector",
+      "name": "4K 5G Projector Smart HD LED WiFi Bluetooth H DMI USB Android Office Home Theater",
+      "reason": "no \"portable\""
     },
     {
-      "pid": "2611280730311616400",
-      "termId": "matter-hub",
-      "name": "Green Firecracker LED String Lights - Christmas Tree Decoration Garland for Holiday Party Home Garden Scene Setup",
-      "reason": "no \"hub\""
+      "pid": "2610140726041604800",
+      "termId": "battery-projector",
+      "name": "M10PLUS Projector  Ultra Clear Home Projector",
+      "reason": "no \"portable\""
     },
     {
-      "pid": "2611280614291626400",
-      "termId": "matter-hub",
-      "name": "Thickened Home Wear Pajama Set For Couples",
-      "reason": "no \"hub\""
+      "pid": "2610111027381638600",
+      "termId": "battery-projector",
+      "name": "Dedicated 3D Projector For Smartphone Screen Mirroring",
+      "reason": "no \"portable\""
+    },
+    {
+      "pid": "2108859798799499266",
+      "termId": "battery-projector",
+      "name": "5G 4K Projector Smart HD LED WiFi Bluetooth H DMI USB Android Office Home Theater",
+      "reason": "no \"portable\""
+    },
+    {
+      "pid": "2611290338261611100",
+      "termId": "magnetic-charging",
+      "name": "Portable, Magnetic, Compact, High-definition Color Bluetooth Photo Printer",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611290230211614800",
+      "termId": "magnetic-charging",
+      "name": "Car Tire Inflator Handheld Wireless Air Pump",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611290219111604100",
+      "termId": "magnetic-charging",
+      "name": "Outdoor Waterproof Smart HD Wireless Remote-control Security PTZ Camera",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611281123441606300",
+      "termId": "magnetic-charging",
+      "name": "Magnetic 2-in-1 Digital Display Hand Warmer",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611281055541604300",
+      "termId": "magnetic-charging",
+      "name": "Portable 15W Bamboo Wireless Charging Phone Stand With Pen Holder",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611281045481602300",
+      "termId": "magnetic-charging",
+      "name": "Bamboo And Wood Multi-function Fast-charging Wireless Charging Dock",
+      "reason": "no \"charger\""
+    },
+    {
+      "pid": "2611281041441614200",
+      "termId": "magnetic-charging",
+      "name": "Magnetic Wireless Charging Multi-function Phone Holder",
+      "reason": "no \"charger\""
     },
     {
       "pid": "2611100351531618400",
@@ -3188,16 +3002,34 @@
       "reason": "no \"wearable\""
     },
     {
+      "pid": "2095043712193171457",
+      "termId": "ai-wearable",
+      "name": "AI Smart Bluetooth Translation Sunglasses Polarized UV Protection Smart Glasses Hands Free Call Comfortable Eyewear For Driving Cycling Outdoor Sports",
+      "reason": "no \"wearable\""
+    },
+    {
       "pid": "2095038332538294273",
       "termId": "ai-wearable",
       "name": "AI Smart Translation Bluetooth Sunglasses Smart Glasses For Cycling Driving Hands Free Call Comfortable Wear Outdoor Sports Sun Glasses",
       "reason": "no \"wearable\""
     },
     {
-      "pid": "2095043712193171457",
+      "pid": "2094733856796041218",
       "termId": "ai-wearable",
-      "name": "AI Smart Bluetooth Translation Sunglasses Polarized UV Protection Smart Glasses Hands Free Call Comfortable Eyewear For Driving Cycling Outdoor Sports",
+      "name": "Smart Bluetooth Glasses With AI Translation HandsFree Call Music Play UV  Blue Light Protection",
       "reason": "no \"wearable\""
+    },
+    {
+      "pid": "2611291042391613600",
+      "termId": "smart-ring",
+      "name": "AA Smart Charging Case LED Display",
+      "reason": "no \"ring\""
+    },
+    {
+      "pid": "2611290219111604100",
+      "termId": "smart-ring",
+      "name": "Outdoor Waterproof Smart HD Wireless Remote-control Security PTZ Camera",
+      "reason": "no \"ring\""
     },
     {
       "pid": "2611280913571612900",
@@ -3212,31 +3044,25 @@
       "reason": "has \"jacket\""
     },
     {
+      "pid": "2611280905331631600",
+      "termId": "smart-ring",
+      "name": "Smart Heated Dog Clothes USB-Charging Heating Vest",
+      "reason": "no \"ring\""
+    },
+    {
+      "pid": "2611280856451608600",
+      "termId": "smart-ring",
+      "name": "USB Smart Heating Thermal Knitted Hat",
+      "reason": "no \"ring\""
+    },
+    {
       "pid": "2611280505151602800",
       "termId": "smart-ring",
       "name": "1.85 Inch Smart Watch With Bluetooth Calling - Heart Rate Blood Oxygen Monitor Multi-Dial Flashlight Fitness Tracker",
       "reason": "no \"ring\""
-    },
-    {
-      "pid": "2611280334351630900",
-      "termId": "smart-ring",
-      "name": "USB-charged Smart Foot Warmer With Built-in Rechargeable Battery",
-      "reason": "no \"ring\""
-    },
-    {
-      "pid": "2126604446122971137",
-      "termId": "smart-ring",
-      "name": "Rotating Electric Toothbrush, Smart Timer 4 Brush Heads 5 Modes USB Rechargeable",
-      "reason": "no \"ring\""
-    },
-    {
-      "pid": "2126585325181288450",
-      "termId": "smart-ring",
-      "name": "2026 Summer New Style Flat Slippers For Women, European And American Style Double Buckle Toe-Ring Sandals, Fashionable Casual Large Size Outdoor Slippers",
-      "reason": "no \"smart\""
     }
   ],
-  "rejectedTotal": 399,
+  "rejectedTotal": 297,
   "novelty": [
     {
       "title": "Aescape AI Massage",
